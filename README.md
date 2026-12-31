@@ -123,4 +123,4 @@ docs/                 figures table, design notes, demo script, interview questi
 - Typeface: IBM Plex Sans (SIL Open Font Licence).
 - Coastlines: [Natural Earth](https://www.naturalearthdata.com/) (public domain).
 
-The earlier version of this project is kept under the git tag `v2-original`.
+The earlier version of this project (14 companies, simulated prices) is commit `78f87ef` in the history.

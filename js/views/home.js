@@ -1,6 +1,6 @@
 // The Globe page: the first thing a visitor sees.
 
-import { loadData, loadSatellites } from '../data.js';
+import { loadData, loadSatellites, daysApart } from '../data.js';
 import { esc, marker, metricValue, SHAPES } from '../ui.js';
 import { formatDate } from '../format.js';
 
@@ -12,7 +12,7 @@ export async function renderHome(root) {
     <section class="globe-page" aria-labelledby="home-title">
       <canvas id="globe" class="globe-canvas" tabindex="0" role="img"
         aria-label="A rotating globe of Earth with the satellites linked to each of the five companies. Drag or use the arrow keys to turn it. The list of companies below does the same job for screen readers."></canvas>
-      <img class="globe-still" src="assets/globe-still.jpg" alt="Earth seen from space with satellites around it" hidden>
+      <img class="globe-still" data-src="assets/globe-still.jpg" alt="Earth seen from space with satellites around it" hidden>
 
       <div class="globe-side">
         <div class="globe-intro">
@@ -53,8 +53,9 @@ export async function renderHome(root) {
   let pickedSatellite = null;
 
   function describe(ticker) {
+    const orbitAge = satData ? daysApart(satData.elements_to, data.today) : 0;
     const base = satData
-      ? `Dots are real satellites. Their positions are calculated from orbits published by CelesTrak on ${formatDate(satData.elements_to)}; this is not a live feed. ${globe?.isRunning() ? 'Time runs 60 times faster than real life so you can see them move. ' : 'Motion is paused. '}Heights above Earth are compressed to fit the screen.`
+      ? `Dots are real satellites. Their positions are calculated from orbits published by CelesTrak on ${formatDate(satData.elements_to)}; this is not a live feed. ${globe?.isRunning() ? 'Time runs 60 times faster than real life so you can see them move. ' : 'Motion is paused. '}Heights above Earth are compressed to fit the screen.${orbitAge > 14 ? ` The orbit data is ${orbitAge} days old, so positions are approximate.` : ''}`
       : '';
     if (!ticker) return base;
     const { company } = data.byTicker[ticker];
@@ -97,7 +98,9 @@ export async function renderHome(root) {
 
   function showStill(reason) {
     canvas.hidden = true;
-    root.querySelector('.globe-still').hidden = false;
+    const still = root.querySelector('.globe-still');
+    still.src = still.dataset.src; // only downloaded when it is needed
+    still.hidden = false;
     root.querySelector('.globe-page').classList.add('still');
     status.textContent = `${reason} This is a still picture. The company list works as normal.`;
     toggle.hidden = true;
