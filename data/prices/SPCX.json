@@ -1,0 +1,16 @@
+{
+  "ticker": "SPCX",
+  "kind": "reference",
+  "_readme": "One closing price, copied by hand from the page named below. It is not a live feed and does not update. When a licensed daily price feed is switched on, scripts/fetch-prices.mjs replaces this file with daily closes and sets kind to 'feed'.",
+  "source": {
+    "name": "Stock Analysis, historical prices page",
+    "url": "https://stockanalysis.com/stocks/spcx/history/",
+    "retrieved": "2026-12-31"
+  },
+  "closes": [
+    {
+      "date": "2026-12-30",
+      "close": 151.0
+    }
+  ]
+}

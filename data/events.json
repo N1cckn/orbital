@@ -1,0 +1,155 @@
+{
+  "_readme": "Upcoming events, each with a real calendar date and a source. 'confirmed' means the company, a regulator or a filing gives the exact day. 'estimated' means the source gives only a window (a month, a quarter, 'no earlier than') or the date is inferred from last year, and 'basis' says which. Dates are only as precise as the source: 2027-02-25 (a day), 2027-02 (a month), 2027-Q1 (a quarter), 2027 (a year). The site hides an event once its date or window has passed, and scripts/prune-events.mjs deletes it from this file.",
+  "last_reviewed": "2026-12-31",
+  "events": [
+    {
+      "ticker": "RKLB", "type": "earnings",
+      "title": "Fourth-quarter and full-year 2026 results",
+      "date": "2027-02", "status": "estimated",
+      "basis": "Rocket Lab has not announced the date. Last year's fourth-quarter results came out on February 26, 2026.",
+      "source_name": "Motley Fool transcript of the Q4 2025 call (for last year's date)",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/02/26/rocket-lab-rklb-q4-2025-earnings-call-transcript",
+      "source_published": "2026-02-26"
+    },
+    {
+      "ticker": "RKLB", "type": "launch",
+      "title": "HASTE launch from Virginia carrying a Lockheed Martin missile-defense test",
+      "date": "2027-02", "status": "estimated",
+      "basis": "Rocket Lab's press release says the mission is scheduled to launch in February; its launch page lists it as no earlier than February 2027.",
+      "source_name": "Rocket Lab press release",
+      "source_url": "https://rocketlabcorp.com/updates/rocket-lab-to-launch-haste-mission-for-lockheed-martin-demonstration/",
+      "source_published": "2026-12-10"
+    },
+    {
+      "ticker": "RKLB", "type": "launch",
+      "title": "First launch of the Neutron rocket",
+      "date": "2027", "status": "estimated",
+      "basis": "Rocket Lab says it aims to debut Neutron in 2027 and has not given a month.",
+      "source_name": "Rocket Lab press release",
+      "source_url": "https://rocketlabcorp.com/updates/mission-success-rocket-lab-closes-out-record-breaking-2026-with-105th-electron-launch-and-nbsp/",
+      "source_published": "2026-12-27"
+    },
+    {
+      "ticker": "LMT", "type": "earnings",
+      "title": "Fourth-quarter and full-year 2026 results",
+      "date": "2027-01", "status": "estimated",
+      "basis": "Lockheed Martin has not announced the date. Last year's fourth-quarter results came out on January 29, 2026.",
+      "source_name": "Lockheed Martin release for the Q4 2025 webcast (for last year's date)",
+      "source_url": "https://finviz.com/news/267633/lockheed-martin-announces-fourth-quarter-and-full-year-2025-earnings-results-webcast",
+      "source_published": "2026-01-05"
+    },
+    {
+      "ticker": "LMT", "type": "launch",
+      "title": "Flight test of Lockheed's new missile-defense kill vehicle, launched by Rocket Lab",
+      "date": "2027-02", "status": "estimated",
+      "basis": "Lockheed Martin's press release says the kill vehicle was shipped to the Wallops Island launch site for a February launch.",
+      "source_name": "Lockheed Martin press release",
+      "source_url": "https://www.prnewswire.com/news-releases/lockheed-martin-announces-upcoming-flight-test-of-new-kill-vehicle-302963835.html",
+      "source_published": "2026-12-10"
+    },
+    {
+      "ticker": "LMT", "type": "other",
+      "title": "First GPS IIIF navigation satellite delivered to the Space Force",
+      "date": "2027-07", "status": "estimated",
+      "basis": "A Lockheed Martin executive said the first unit is slated for delivery in July 2027.",
+      "source_name": "Aerospace America",
+      "source_url": "https://aerospaceamerica.aiaa.org/first-next-generation-gps-satellite-on-track-for-mid-2027-delivery-lockheed-martin-says/",
+      "source_published": "2026-12-21"
+    },
+    {
+      "ticker": "LMT", "type": "launch",
+      "title": "Artemis III, flying the Lockheed-built Orion crew capsule",
+      "date": "2027", "status": "estimated",
+      "basis": "NASA's mission page lists the launch as 2027 without a month.",
+      "source_name": "NASA Artemis III mission page",
+      "source_url": "https://www.nasa.gov/mission/artemis-iii/"
+    },
+    {
+      "ticker": "SPCX", "type": "launch",
+      "title": "Starship Flight 17, the first Starship launch from Florida",
+      "date": "2027-01", "status": "estimated",
+      "basis": "The Launch Library schedule lists it as no earlier than late January. SpaceX and the FAA have not confirmed a day.",
+      "source_name": "Launch Library 2 (The Space Devs)",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/edede59d-b2c5-4596-8f5a-78230d7aca4b/",
+      "source_published": "2026-12-11"
+    },
+    {
+      "ticker": "SPCX", "type": "other",
+      "title": "IPO lock-up: up to 176.0 million more shares become free to sell",
+      "date": "2027-03-18", "status": "confirmed",
+      "source_name": "SpaceX IPO prospectus (Form 424B4)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+      "source_published": "2026-06-12"
+    },
+    {
+      "ticker": "SPCX", "type": "other",
+      "title": "IPO lock-up: up to 176.0 million more shares become free to sell",
+      "date": "2027-05-17", "status": "confirmed",
+      "source_name": "SpaceX IPO prospectus (Form 424B4)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+      "source_published": "2026-06-12"
+    },
+    {
+      "ticker": "SPCX", "type": "other",
+      "title": "IPO lock-up ends for Elon Musk's shares and the last 351.9 million other shares",
+      "date": "2027-06-12", "status": "confirmed",
+      "source_name": "SpaceX IPO prospectus (Form 424B4)",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+      "source_published": "2026-06-12"
+    },
+    {
+      "ticker": "ASTS", "type": "earnings",
+      "title": "Fourth-quarter and full-year 2026 results",
+      "date": "2027-03", "status": "estimated",
+      "basis": "AST SpaceMobile has not announced the date. Last year's fourth-quarter results came out on March 2, 2026.",
+      "source_name": "Motley Fool transcript of the Q4 2025 call (for last year's date)",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/03/02/ast-spacemobile-asts-q4-2025-earnings-transcript/",
+      "source_published": "2026-03-02"
+    },
+    {
+      "ticker": "ASTS", "type": "launch",
+      "title": "BlueBird satellites 14 to 16 launch on a SpaceX Falcon 9",
+      "date": "2027-Q1", "status": "estimated",
+      "basis": "The Launch Library schedule lists the launch for the first quarter of 2027. AST said in November 2026 the satellites were at Cape Canaveral awaiting a launch date.",
+      "source_name": "Launch Library 2 (The Space Devs)",
+      "source_url": "https://ll.thespacedevs.com/2.3.0/launches/11b218b1-5e40-4b9d-854e-50320299239d/",
+      "source_published": "2026-11-29"
+    },
+    {
+      "ticker": "ASTS", "type": "launch",
+      "title": "BlueBird satellites 17 to 19 launch on Blue Origin's New Glenn",
+      "date": "2027-Q1", "status": "estimated",
+      "basis": "AST's third-quarter 2026 business update says a Blue Origin launch is expected in early Q1 2027.",
+      "source_name": "AST SpaceMobile Q3 2026 business update",
+      "source_url": "https://irp.cdn-website.com/bbb776b9/files/uploaded/AST+SpaceMobile+Q3+2026+Business+Update_vF.pdf",
+      "source_published": "2026-11-09"
+    },
+    {
+      "ticker": "PL", "type": "launch",
+      "title": "Two Pelican imaging satellites, Tanager-3 and 12 SuperDoves launch on SpaceX Transporter-19",
+      "date": "2027-02", "status": "estimated",
+      "basis": "Planet says the satellites have shipped for Transporter-19 but gives no date. NASASpaceFlight reports the mission is scheduled no earlier than February 2027.",
+      "source_name": "Planet Labs press release",
+      "source_url": "https://investors.planet.com/news/news-details/2026/Planet-Ships-Pelican-13-Pelican-14-Tanager-3-and-Flock-4K-to-Launch-Site/default.aspx",
+      "source_published": "2026-12-18"
+    },
+    {
+      "ticker": "PL", "type": "earnings",
+      "title": "Fiscal fourth-quarter and full-year results (year ending January 31, 2027)",
+      "date": "2027-03", "status": "estimated",
+      "basis": "Planet has not announced the date. Last year's fiscal fourth-quarter call was on March 19, 2026.",
+      "source_name": "Planet Labs investor relations (for last year's date)",
+      "source_url": "https://investors.planet.com/events-and-presentations/events/event-details/2026/Planet-Labs-PBC-Fiscal-Fourth-Quarter-and-Full-Year-2026-Earnings-Call/default.aspx",
+      "source_published": "2026-03-19"
+    },
+    {
+      "ticker": "PL", "type": "launch",
+      "title": "First Berlin-built Pelican satellites launch on Isar Aerospace's Spectrum rocket",
+      "date": "2027", "status": "estimated",
+      "basis": "Planet's third-quarter results say the launch is scheduled for 2027 without a month.",
+      "source_name": "Planet Labs third-quarter fiscal 2027 results",
+      "source_url": "https://investors.planet.com/news/news-details/2026/Planet-Reports-Financial-Results-for-Third-Quarter-of-Fiscal-Year-2027/default.aspx",
+      "source_published": "2026-12-10"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+# Refreshes the data in /data every weekday evening (US time) and commits it.
+#
+# Safety rules:
+#  - Each fetch script keeps the existing file if its fetch fails, so the site never loses its
+#    last good data and never shows made-up numbers.
+#  - The tests must pass before anything is committed. If they fail, nothing is saved.
+#  - The price step does nothing unless the ALPHAVANTAGE_API_KEY secret exists
+#    (Settings > Secrets and variables > Actions). Keys are never stored in the repo or the page.
+
+name: Update data
+
+on:
+  schedule:
+    - cron: '23 23 * * 1-5'   # 23:23 UTC, Monday to Friday (after the US market close)
+  workflow_dispatch:           # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Fundamentals from SEC EDGAR
+        continue-on-error: true
+        run: node scripts/fetch-fundamentals.mjs
+
+      - name: Daily closing prices (only if a licensed key is configured)
+        continue-on-error: true
+        env:
+          ALPHAVANTAGE_API_KEY: ${{ secrets.ALPHAVANTAGE_API_KEY }}
+        run: node scripts/fetch-prices.mjs
+
+      - name: Satellite orbits from CelesTrak
+        continue-on-error: true
+        run: node scripts/fetch-satellites.mjs
+
+      - name: Remove events that have passed
+        run: node scripts/prune-events.mjs
+
+      - name: Rebuild the figures table
+        run: node scripts/build-figures-table.mjs
+
+      - name: Run the checks (nothing is saved if these fail)
+        run: npm test
+
+      - name: Commit the refreshed data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data docs/FIGURES.md
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Update data $(date -u +%Y-%m-%d)"
+            git push
+          fi
