@@ -1,47 +1,126 @@
-# Orbital — Space Economy Markets
+# ORBITAL
 
-A single-file research dashboard for the space economy: aerospace, satellite and defense companies in one place, with a daily briefing, a launch tracker and a built-in AI assistant. Built as a portfolio project exploring the intersection of space and finance.
+**Five space and defense companies, valued from their own SEC filings.**
 
-**Live demo:** https://n1cckn.github.io/orbital/
+A student project by Nicholas Nelson (finance, Florida International University).
 
----
+Live site: https://n1cckn.github.io/orbital/
+
+![The ORBITAL globe page: Earth on a night sky with each company's satellites](docs/screenshot.jpg)
+
+**For education only, not investment advice.**
 
 ## What it does
 
-**Briefing** — The landing page. A plain-language daily summary written automatically from the data: a headline, the index move and market breadth, three things to know (biggest mover, next catalyst, next launch), a sector scorecard, and what's coming up.
+ORBITAL asks one question about each company: is it worth its price? It covers Rocket Lab, Lockheed Martin, SpaceX, AST SpaceMobile and Planet Labs.
 
-**Markets** — An equal-weight sector index (ORBX) across 14 public companies, a market-cap heatmap colored by the day's moves, top gainers and decliners, a full coverage table with 30-day trend lines and composite scores, a growth-vs-profitability positioning chart, and an upcoming-catalysts calendar.
+- **Globe.** Earth with the real satellites tied to each company. Pick a company to see one sentence, three numbers and a link to the full analysis.
+- **Companies.** One page per company, always in the same order: the question, three key numbers, one chart, a valuation model with sliders, risk flags, upcoming events, and the full financials with a source link for every figure.
+- **Compare.** Two companies side by side on six measures, with a plain warning whenever the comparison is not like for like.
+- **About.** Where the numbers come from, how the model works and what it leaves out.
 
-**Companies** — A deep dive on each name: price charts from intraday to full history since IPO, a 50-day average, bull/base/bear scenario projections inside a volatility cone, fundamentals, risk metrics (volatility, max drawdown, Sharpe), a transparent 0–100 Orbital Score with its factor breakdown, and a valuation sandbox (growth, exit multiple and discount-rate sliders → implied share price).
+## The rule the site is built on
 
-**Compare** — Up to four companies rebased to 100, plus a side-by-side metrics table that highlights the best value in each row.
+Every number is real, sourced and dated, or it is not shown.
 
-**Portfolio lab** — Allocate a hypothetical $10,000 across up to six names (with presets) and backtest it over 12 months against the index: return, outperformance, volatility, drawdown, Sharpe, an allocation donut and a correlation matrix.
+- Financial figures come from SEC EDGAR. Each one carries its form type, period, filing date and a link to the filing.
+- Ratios are never typed in. The site stores only the reported inputs and calculates the rest in the browser.
+- If something cannot be calculated from real inputs, the page says "Not available" and gives the reason.
+- There is no simulated data and no random number generator anywhere in the code.
+- If an automatic update fails, the site keeps the last good data and shows its real date.
 
-**Launches** — A launch schedule tied to the companies in coverage, with a live countdown to the next launch, status for each mission, recent results, and a 12-month launch-cadence chart.
+A table of every figure with its source link is in [docs/FIGURES.md](docs/FIGURES.md).
 
-**Orbit** — An interactive diagram of the constellations behind the stocks (Iridium, Planet, AST SpaceMobile, Globalstar, GPS, the GEO belt and more) plus the real Mars orbiter fleet. Click a satellite to see what it is and which company it ties back to.
+## Where the data comes from
 
-**Private markets** — The private pipeline (SpaceX/Starlink, Anduril, Sierra Space, Axiom, Relativity and more) with estimated valuations, last raises and listing outlook.
+| Data | Source | How it gets here |
+|---|---|---|
+| Revenue, profit, cash flow, cash, debt, backlog | SEC EDGAR "company facts" | `scripts/fetch-fundamentals.mjs`, run on a schedule |
+| Shares outstanding (all classes) | Cover page of the latest 10-Q or 10-K | Same script |
+| SpaceX full-year 2023 to 2025 | SpaceX IPO prospectus (Form 424B4) | Typed in by hand in `data/manual/SPCX.json`, marked "hand-entered" |
+| Share price | One closing price per company from a public quote page | Typed in by hand in `data/prices/`. See [docs/PRICE_FEED.md](docs/PRICE_FEED.md) for why |
+| Upcoming events | Company releases, SEC filings, launch schedules | `data/events.json`, each marked confirmed or estimated |
+| Satellite orbits | CelesTrak | `scripts/fetch-satellites.mjs` |
+| Coastlines | Natural Earth (public domain) | `assets/land.png` |
 
-**News** — Live headlines from Yahoo Finance ticker feeds, with automatic fallback to GDELT and Hacker News. Stories are tagged with tickers, filterable by company, refresh every 5 minutes, and link to the original publisher.
+## The four automated checks
 
-**Ask Orbital (AI assistant)** — A chat panel on every page. Out of the box it answers from the dashboard's own data: company profiles, risks, scenarios, comparisons, rankings ("which defense company is cheapest?"), launches, catalysts, private companies, your portfolio and definitions of every metric. Visitors can add their own Anthropic API key in its settings to get open-ended answers from Claude, which receives a snapshot of the dashboard as context.
+`npm test` runs these with nothing to install beyond Node.js 22. They also run on every push and before every scheduled data update.
 
-Also included: a static market strip, search with Ctrl/⌘ K (which can hand any query to the assistant), a watchlist, shareable links to each page (e.g. `#launch`), and full mobile support.
+1. **A displayed ratio must match its inputs.** Each figure is recalculated from the raw stored numbers by separate code and compared with what the site shows.
+2. **Every figure must have a source and a date.**
+3. **An upcoming event must not be in the past.**
+4. **No random number generator** may appear in any file the site ships.
 
-## Tech notes
+## Run it on your own computer
 
-- **Zero dependencies, one file.** Vanilla JavaScript, hand-built SVG and canvas charts, CSS custom properties. No frameworks and no build step — open `index.html` in any modern browser.
-- **Editorial design system, tuned for comfortable reading.** Dark text on a dimmed warm-stone background (no pure white), body text at about 13:1 contrast (above the WCAG AAA 7:1 bar without the harshness of pure black on white), paragraphs capped near 70 characters per line, serif headlines (Newsreader) with Inter for interface text, and one terracotta accent.
-- **Real quotes when available, simulation otherwise.** The app tries delayed Yahoo Finance quotes and falls back to seeded random walks (reconstructed back to each company's IPO). The header always says which one you're seeing.
-- **Analytics are computed, not hardcoded** — Sharpe ratios, drawdowns, correlations, the scoring model, backtests and the daily briefing all derive from the price series at runtime.
-- **Bring-your-own-key AI.** The site is static, so it never holds a secret key. Visitors who connect Claude send requests straight from their browser to `api.anthropic.com`; the key stays in their browser and can be removed at any time.
+You need [Node.js](https://nodejs.org/) 22 or newer and Python 3 (for the simple local web server).
 
-## Disclaimer
+```bash
+npm test
+```
 
-Company fundamentals, catalysts, the launch schedule and private valuations are illustrative demo data. Prices are simulated unless the header shows market data. Nothing here is investment advice. News headlines come from third-party feeds and belong to their publishers.
+```bash
+npm run serve
+```
 
-## Roadmap
+Then open http://localhost:8080 in a browser.
 
-Real market data through a keyed API, an always-on assistant through a small backend proxy (so visitors don't need their own key), persistent watchlists and portfolios, more coverage, and earnings-call summaries per company.
+## Update the data by hand
+
+The scheduled job (`.github/workflows/update-data.yml`) does this every weekday. To run the steps yourself:
+
+```bash
+npm run update:fundamentals
+```
+
+```bash
+npm run update:satellites
+```
+
+```bash
+npm run update:events
+```
+
+```bash
+npm run figures
+```
+
+## Add a company
+
+1. Add an entry to `data/companies.json`: ticker, name, SEC CIK number, the names of its cash and debt lines, a one-sentence summary with a source link, a color and which satellites stand for it.
+2. Run `npm run update:fundamentals`.
+3. Add a file in `data/prices/` with one dated, sourced closing price.
+4. Run `npm test`. The checks will tell you if a source or date is missing.
+
+## How the files are laid out
+
+```
+index.html            the page shell (header, footer)
+css/site.css          all styling
+js/calc.js            every formula (shared by the site and the tests)
+js/format.js          turns numbers into the text shown
+js/views/             one file per page: home (globe), companies, company, compare, about
+js/globe.js           draws the globe and places the satellites
+data/                 all data, as JSON
+scripts/              the scripts that fetch and tidy the data
+tests/                the automated checks
+docs/                 figures table, design notes, demo script, interview questions
+```
+
+## Things to know
+
+- The valuation model is deliberately simple and has real limits. They are listed on the About page.
+- The bear, base and bull cases currently come from one fixed rule applied to every company. They are placeholders until the author writes his own in `data/cases.json`.
+- The "My take" section appears on a company page only once the author has written it in `data/takes.json`.
+- This site was built with AI coding tools (Claude Code).
+
+## Credits
+
+- Financial data: U.S. Securities and Exchange Commission, EDGAR.
+- Satellite orbits: [CelesTrak](https://celestrak.org/).
+- Orbit calculations: [satellite.js](https://github.com/shashwatak/satellite-js) (MIT licence).
+- Typeface: IBM Plex Sans (SIL Open Font Licence).
+- Coastlines: [Natural Earth](https://www.naturalearthdata.com/) (public domain).
+
+The earlier version of this project is kept under the git tag `v2-original`.

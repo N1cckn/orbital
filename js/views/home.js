@@ -73,7 +73,6 @@ export async function renderHome(root) {
     const m = analysis?.metrics;
     const priceDate = m?.price.value != null ? formatDate(m.price.period.end) : null;
     panel.innerHTML = `
-      <button type="button" class="panel-close" aria-label="Close">Close</button>
       <h2 tabindex="-1">${marker(company, 14)} ${esc(company.name)}</h2>
       <p>${esc(company.about?.summary ?? '')}</p>
       <dl class="panel-numbers">
@@ -81,7 +80,8 @@ export async function renderHome(root) {
         <div><dt>Revenue, last 12 months</dt><dd>${m ? metricValue(m.revenue) : 'Not available'}</dd></div>
         <div><dt>Revenue growth${m?.revenue_growth.basis === 'ytd' ? ', year to date' : ''}</dt><dd>${m ? metricValue(m.revenue_growth, { plus: true }) : 'Not available'}</dd></div>
       </dl>
-      <a class="button" href="#/company/${esc(company.ticker)}">See the full analysis</a>`;
+      <a class="button" href="#/company/${esc(company.ticker)}">See the full analysis</a>
+      <button type="button" class="panel-close">Close</button>`;
     panel.hidden = false;
     panel.querySelector('.panel-close').addEventListener('click', () => {
       select(null);
@@ -93,7 +93,7 @@ export async function renderHome(root) {
   for (const b of root.querySelectorAll('.legend-item')) {
     b.addEventListener('click', (e) => select(b.getAttribute('aria-pressed') === 'true' ? null : b.dataset.ticker, null, { focusPanel: e.detail === 0 }));
   }
-  root.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !panel.hidden) panel.querySelector('.panel-close').click(); });
+  root.querySelector('.globe-page').addEventListener('keydown', (e) => { if (e.key === 'Escape' && !panel.hidden) panel.querySelector('.panel-close').click(); });
 
   function showStill(reason) {
     canvas.hidden = true;

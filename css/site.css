@@ -93,6 +93,7 @@ li > .source, td > .source { margin-top: 3px; }
 .na { color: var(--ink-2); font-weight: 400; }
 .block { margin-top: 44px; padding-top: 28px; border-top: 1px solid var(--rule); }
 .block > p + p, .block > ul + p, .block > ol + p { margin-top: 12px; }
+.block > h2 + p, .block > h3 + p { margin-top: 8px; }
 .block p, .block li { max-width: 72ch; }
 .marker { display: inline-block; vertical-align: -0.08em; flex: none; }
 
@@ -300,17 +301,23 @@ select { padding: 9px 34px 9px 12px; border: 1px solid var(--ink); border-radius
   .cmp-fill, .chart .bar path { forced-color-adjust: none; }
 }
 
-/* ---- Alternative look ("Direction B"), kept so it is easy to switch. Add ?direction=b to the address. */
+/* ---- Alternative look ("Direction B: Blueprint"), kept so it is easy to switch.
+   Add ?direction=b to the address to see it. To make it the default, set data-direction="b" on <html>. */
 html[data-direction="b"] {
-  --font: Georgia, "Times New Roman", serif;
-  --radius: 999px;
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --radius: 0;
+  --accent: #1746d1;
 }
-html[data-direction="b"]:not(.on-globe) { --bg: #f6f7f9; --wash: #ffffff; --ink: #0b1f44; --ink-2: #4a5a78; --rule: #cfd6e4; }
-html[data-direction="b"].on-globe { --bg: #0a1a3c; }
-html[data-direction="b"] body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+html[data-direction="b"]:not(.on-globe) { --ink: #0b1f44; --ink-2: #4a5a78; --rule: #c5cee0; --wash: #eef2fa; }
+html[data-direction="b"].on-globe { --bg: #081535; --accent: #9db8ff; }
 html[data-direction="b"] h1 { font-weight: 800; letter-spacing: -0.03em; }
-html[data-direction="b"] .wordmark { letter-spacing: 0; font-weight: 800; font-size: 1.2rem; }
-html[data-direction="b"] .block { background: #fff; border: 1px solid var(--rule); border-radius: 14px; padding: 26px; margin-top: 22px; }
-html[data-direction="b"] .key { border-left: 0; }
-html[data-direction="b"] .button, html[data-direction="b"] .case[aria-pressed="true"] { background: #1746d1; color: #fff; }
-html[data-direction="b"] .panel { background: #12295c; border-radius: 16px; }
+html[data-direction="b"] h2 { font-weight: 700; }
+html[data-direction="b"] .wordmark { letter-spacing: 0; font-weight: 800; font-size: 1.25rem; }
+html[data-direction="b"] .block { border-top: 2px solid var(--ink); }
+html[data-direction="b"] .key-value { font-weight: 700; color: var(--accent); }
+html[data-direction="b"] .site-header nav a[aria-current="page"] { border-bottom-color: var(--accent); color: var(--accent); }
+html[data-direction="b"] .button, html[data-direction="b"] .case[aria-pressed="true"] { background: var(--accent); color: #fff; }
+html[data-direction="b"].on-globe .button { color: #081535; }
+html[data-direction="b"] input[type="range"] { accent-color: var(--accent); }
+html[data-direction="b"] .notices { border-left-color: var(--accent); }
+html[data-direction="b"] .panel { background: #0d2152; }
