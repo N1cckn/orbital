@@ -1,0 +1,34 @@
+{
+  "_readme": "SpaceX has not filed an annual report (10-K) yet, so its full-year figures are not in the SEC's data feed. These were copied by hand from the final IPO prospectus (Form 424B4). Amounts in the prospectus are in millions of dollars; they are stored here in dollars. Once SpaceX files its first 10-K, the fetch script uses that automatically and this file can be deleted.",
+  "source": {
+    "form": "424B4",
+    "filed": "2026-06-12",
+    "accn": "0001628280-26-042639",
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+    "note": "The prospectus states that these figures include xAI and X Holdings for all periods shown, because those deals were between companies under common control."
+  },
+  "facts": [
+    { "metric": "revenue", "start": "2025-01-01", "end": "2025-12-31", "val": 18674000000, "where": "Summary Historical Consolidated Financial and Operating Data, Statements of Operations Data: Revenue" },
+    { "metric": "revenue", "start": "2024-01-01", "end": "2024-12-31", "val": 14015000000, "where": "Summary Historical Consolidated Financial and Operating Data, Statements of Operations Data: Revenue" },
+    { "metric": "revenue", "start": "2023-01-01", "end": "2023-12-31", "val": 10387000000, "where": "Summary Historical Consolidated Financial and Operating Data, Statements of Operations Data: Revenue" },
+
+    { "metric": "cost_of_revenue", "start": "2025-01-01", "end": "2025-12-31", "val": 9451000000, "where": "Management's Discussion and Analysis, Results of Operations table: Cost of revenue" },
+    { "metric": "cost_of_revenue", "start": "2024-01-01", "end": "2024-12-31", "val": 7996000000, "where": "Management's Discussion and Analysis, Results of Operations table: Cost of revenue" },
+
+    { "metric": "operating_income", "start": "2025-01-01", "end": "2025-12-31", "val": -2589000000, "where": "Statements of Operations Data: Income (loss) from operations" },
+    { "metric": "operating_income", "start": "2024-01-01", "end": "2024-12-31", "val": 466000000, "where": "Statements of Operations Data: Income (loss) from operations" },
+    { "metric": "operating_income", "start": "2023-01-01", "end": "2023-12-31", "val": -3505000000, "where": "Statements of Operations Data: Income (loss) from operations" },
+
+    { "metric": "net_income", "start": "2025-01-01", "end": "2025-12-31", "val": -4937000000, "where": "Statements of Operations Data: Net income (loss)" },
+    { "metric": "net_income", "start": "2024-01-01", "end": "2024-12-31", "val": 791000000, "where": "Statements of Operations Data: Net income (loss)" },
+    { "metric": "net_income", "start": "2023-01-01", "end": "2023-12-31", "val": -4628000000, "where": "Statements of Operations Data: Net income (loss)" },
+
+    { "metric": "operating_cash_flow", "start": "2025-01-01", "end": "2025-12-31", "val": 6785000000, "where": "Statement of Cash Flows Data: Net cash provided by operating activities" },
+    { "metric": "operating_cash_flow", "start": "2024-01-01", "end": "2024-12-31", "val": 5776000000, "where": "Statement of Cash Flows Data: Net cash provided by operating activities" },
+    { "metric": "operating_cash_flow", "start": "2023-01-01", "end": "2023-12-31", "val": 4520000000, "where": "Statement of Cash Flows Data: Net cash provided by operating activities" },
+
+    { "metric": "capex", "start": "2025-01-01", "end": "2025-12-31", "val": 20737000000, "where": "Consolidated Statements of Cash Flows: Purchases of property, plant, and equipment" },
+    { "metric": "capex", "start": "2024-01-01", "end": "2024-12-31", "val": 11163000000, "where": "Consolidated Statements of Cash Flows: Purchases of property, plant, and equipment" },
+    { "metric": "capex", "start": "2023-01-01", "end": "2023-12-31", "val": 4415000000, "where": "Consolidated Statements of Cash Flows: Purchases of property, plant, and equipment" }
+  ]
+}

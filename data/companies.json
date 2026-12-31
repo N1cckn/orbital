@@ -1,0 +1,96 @@
+{
+  "_readme": "The list of companies the site covers. To add a company: add an entry here (ticker, name, SEC CIK number and the names of its cash and debt lines), then run `node scripts/fetch-fundamentals.mjs`. Every 'facts' line under 'about' needs a source link.",
+  "companies": [
+    {
+      "ticker": "RKLB",
+      "name": "Rocket Lab",
+      "legal_name": "Rocket Lab Corporation",
+      "exchange": "Nasdaq",
+      "cik": "0001819994",
+      "fiscal_year_end": "December 31",
+      "sec": {
+        "cash": [
+          { "concept": "CashAndCashEquivalentsAtCarryingValue", "label": "Cash and cash equivalents" },
+          { "concept": "MarketableSecuritiesCurrent", "label": "Marketable securities, current" }
+        ],
+        "debt": [
+          { "concept": "LongTermDebt", "label": "Convertible senior notes, net" },
+          { "concept": "LongTermDebtNoncurrent", "label": "Long-term borrowings, net" }
+        ]
+      }
+    },
+    {
+      "ticker": "LMT",
+      "name": "Lockheed Martin",
+      "legal_name": "Lockheed Martin Corporation",
+      "exchange": "NYSE",
+      "cik": "0000936468",
+      "fiscal_year_end": "December 31",
+      "sec": {
+        "cash": [
+          { "concept": "CashAndCashEquivalentsAtCarryingValue", "label": "Cash and cash equivalents" }
+        ],
+        "debt": [
+          { "concept": "LongTermDebtCurrent", "label": "Current maturities of long-term debt" },
+          { "concept": "LongTermDebtNoncurrent", "label": "Long-term debt, net" }
+        ],
+        "capex": ["PaymentsToAcquireProductiveAssets"]
+      }
+    },
+    {
+      "ticker": "SPCX",
+      "name": "SpaceX",
+      "legal_name": "Space Exploration Technologies Corp.",
+      "exchange": "Nasdaq",
+      "cik": "0001181412",
+      "fiscal_year_end": "December 31",
+      "manual_facts": "data/manual/SPCX.json",
+      "sec": {
+        "cash": [
+          { "concept": "CashAndCashEquivalentsAtCarryingValue", "label": "Cash and cash equivalents" },
+          { "concept": "MarketableSecuritiesCurrent", "label": "Marketable securities" }
+        ],
+        "debt": [
+          { "concept": "LongTermDebtAndCapitalLeaseObligationsCurrent", "label": "Debt and finance leases, current" },
+          { "concept": "LongTermDebtAndCapitalLeaseObligations", "label": "Debt and finance leases, net of current" }
+        ]
+      }
+    },
+    {
+      "ticker": "ASTS",
+      "name": "AST SpaceMobile",
+      "legal_name": "AST SpaceMobile, Inc.",
+      "exchange": "Nasdaq",
+      "cik": "0001780312",
+      "fiscal_year_end": "December 31",
+      "sec": {
+        "cash": [
+          { "concept": "CashAndCashEquivalentsAtCarryingValue", "label": "Cash and cash equivalents" }
+        ],
+        "debt": [
+          { "concept": "LongTermDebtCurrent", "label": "Current portion of long-term debt" },
+          { "concept": "LongTermDebtNoncurrent", "label": "Long-term debt, net" }
+        ],
+        "net_income": ["ProfitLoss"],
+        "total_operating_costs": ["OperatingExpenses"]
+      }
+    },
+    {
+      "ticker": "PL",
+      "name": "Planet Labs",
+      "legal_name": "Planet Labs PBC",
+      "exchange": "NYSE",
+      "cik": "0001836833",
+      "fiscal_year_end": "January 31",
+      "sec": {
+        "cash": [
+          { "concept": "CashAndCashEquivalentsAtCarryingValue", "label": "Cash and cash equivalents" },
+          { "concept": "AvailableForSaleSecuritiesDebtSecuritiesCurrent", "label": "Short-term investments" }
+        ],
+        "debt": [
+          { "concept": "ConvertibleNotesPayable", "label": "Convertible notes" }
+        ]
+      }
+    }
+  ]
+}

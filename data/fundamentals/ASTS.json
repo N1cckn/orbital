@@ -1,0 +1,871 @@
+{
+  "ticker": "ASTS",
+  "cik": "0001780312",
+  "entity_name": "AST SpaceMobile, Inc.",
+  "source": "SEC EDGAR (XBRL company facts and filing documents)",
+  "fetched_at": "2026-12-31T10:17:24.710Z",
+  "latest_report": {
+    "form": "10-Q",
+    "filed": "2026-11-09",
+    "period": "2026-09-30",
+    "accn": "0001193125-26-453759",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm"
+  },
+  "flow": {
+    "revenue": {
+      "label": "Revenue",
+      "ttm_inputs": {
+        "annual": {
+          "val": 70918000,
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "form": "10-K",
+          "filed": "2026-03-02",
+          "accn": "0001780312-26-000006",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm",
+          "concept": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+          "entry": "sec-xbrl"
+        },
+        "ytd": {
+          "val": 88575000,
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "form": "10-Q",
+          "filed": "2026-11-09",
+          "accn": "0001193125-26-453759",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm",
+          "concept": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+          "entry": "sec-xbrl"
+        },
+        "prior_ytd": {
+          "val": 16613000,
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "form": "10-Q",
+          "filed": "2026-11-09",
+          "accn": "0001193125-26-453759",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm",
+          "concept": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+          "entry": "sec-xbrl"
+        }
+      },
+      "prior_ttm_inputs": {
+        "annual": {
+          "val": 4400000,
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "form": "10-K",
+          "filed": "2025-03-03",
+          "accn": "0000950170-25-030909",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000095017025030909/asts-20241231.htm",
+          "concept": "us-gaap:Revenues",
+          "entry": "sec-xbrl"
+        },
+        "ytd": {
+          "val": 16613000,
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "form": "10-Q",
+          "filed": "2026-11-09",
+          "accn": "0001193125-26-453759",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm",
+          "concept": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+          "entry": "sec-xbrl"
+        },
+        "prior_ytd": {
+          "val": 2500000,
+          "start": "2024-01-01",
+          "end": "2024-09-30",
+          "form": "10-Q",
+          "filed": "2024-11-14",
+          "accn": "0000950170-24-127101",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000095017024127101/asts-20240930.htm",
+          "concept": "us-gaap:Revenues",
+          "entry": "sec-xbrl"
+        }
+      },
+      "ytd_inputs": {
+        "ytd": {
+          "val": 88575000,
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "form": "10-Q",
+          "filed": "2026-11-09",
+          "accn": "0001193125-26-453759",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm",
+          "concept": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+          "entry": "sec-xbrl"
+        },
+        "prior_ytd": {
+          "val": 16613000,
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "form": "10-Q",
+          "filed": "2026-11-09",
+          "accn": "0001193125-26-453759",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm",
+          "concept": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+          "entry": "sec-xbrl"
+        }
+      },
+      "annual_history": [
+        {
+          "val": 12405000,
+          "start": "2021-01-01",
+          "end": "2021-12-31",
+          "form": "10-K",
+          "filed": "2023-03-31",
+          "accn": "0000950170-23-011124",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000095017023011124/asts-20221231.htm",
+          "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "entry": "sec-xbrl"
+        },
+        {
+          "val": 13825000,
+          "start": "2022-01-01",
+          "end": "2022-12-31",
+          "form": "10-K",
+          "filed": "2024-04-01",
+          "accn": "0000950170-24-039342",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000095017024039342/asts-20231231.htm",
+          "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "entry": "sec-xbrl"
+        },
+        {
+          "val": 0,
+          "start": "2023-01-01",
+          "end": "2023-12-31",
+          "form": "10-K",
+          "filed": "2025-03-03",
+          "accn": "0000950170-25-030909",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000095017025030909/asts-20241231.htm",
+          "concept": "us-gaap:Revenues",
+          "entry": "sec-xbrl"
+        },
+        {
+          "val": 4400000,
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "form": "10-K",
+          "filed": "2025-03-03",
+          "accn": "0000950170-25-030909",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000095017025030909/asts-20241231.htm",
+          "concept": "us-gaap:Revenues",
+          "entry": "sec-xbrl"
+        },
+        {
+          "val": 70918000,
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "form": "10-K",
+          "filed": "2026-03-02",
+          "accn": "0001780312-26-000006",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm",
+          "concept": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+          "entry": "sec-xbrl"
+        }
+      ]
+    },
+    "net_income": {
+      "label": "Net income",
+      "ttm_inputs": {
+        "annual": {
+          "val": -461011000,
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "form": "10-K",
+          "filed": "2026-03-02",
+          "accn": "0001780312-26-000006",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm",
+          "concept": "us-gaap:ProfitLoss",
+          "entry": "sec-xbrl"
+        },
+        "ytd": {
+          "val": -721288000,
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "form": "10-Q",
+          "filed": "2026-11-09",
+          "accn": "0001193125-26-453759",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm",
+          "concept": "us-gaap:ProfitLoss",
+          "entry": "sec-xbrl"
+        },
+        "prior_ytd": {
+          "val": -363358000,
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "form": "10-Q",
+          "filed": "2026-11-09",
+          "accn": "0001193125-26-453759",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm",
+          "concept": "us-gaap:ProfitLoss",
+          "entry": "sec-xbrl"
+        }
+      },
+      "prior_ttm_inputs": {
+        "annual": {
+          "val": -526330000,
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "form": "10-K",
+          "filed": "2026-03-02",
+          "accn": "0001780312-26-000006",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm",
+          "concept": "us-gaap:ProfitLoss",
+          "entry": "sec-xbrl"
+        },
+        "ytd": {
+          "val": -363358000,
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "form": "10-Q",
+          "filed": "2026-11-09",
+          "accn": "0001193125-26-453759",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm",
+          "concept": "us-gaap:ProfitLoss",
+          "entry": "sec-xbrl"
+        },
+        "prior_ytd": {
+          "val": -474234000,
+          "start": "2024-01-01",
+          "end": "2024-09-30",
+          "form": "10-Q",
+          "filed": "2025-11-10",
+          "accn": "0001193125-25-274391",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312525274391/asts-20250930.htm",
+          "concept": "us-gaap:ProfitLoss",
+          "entry": "sec-xbrl"
+        }
+      },
+      "ytd_inputs": {
+        "ytd": {
+          "val": -721288000,
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "form": "10-Q",
+          "filed": "2026-11-09",
+          "accn": "0001193125-26-453759",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm",
+          "concept": "us-gaap:ProfitLoss",
+          "entry": "sec-xbrl"
+        },
+        "prior_ytd": {
+          "val": -363358000,
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "form": "10-Q",
+          "filed": "2026-11-09",
+          "accn": "0001193125-26-453759",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm",
+          "concept": "us-gaap:ProfitLoss",
+          "entry": "sec-xbrl"
+        }
+      },
+      "annual_history": [
+        {
+          "val": -73261000,
+          "start": "2021-01-01",
+          "end": "2021-12-31",
+          "form": "10-K",
+          "filed": "2023-03-31",
+          "accn": "0000950170-23-011124",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000095017023011124/asts-20221231.htm",
+          "concept": "us-gaap:ProfitLoss",
+          "entry": "sec-xbrl"
+        },
+        {
+          "val": -103113000,
+          "start": "2022-01-01",
+          "end": "2022-12-31",
+          "form": "10-K",
+          "filed": "2025-03-03",
+          "accn": "0000950170-25-030909",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000095017025030909/asts-20241231.htm",
+          "concept": "us-gaap:ProfitLoss",
+          "entry": "sec-xbrl"
+        },
+        {
+          "val": -222677000,
+          "start": "2023-01-01",
+          "end": "2023-12-31",
+          "form": "10-K",
+          "filed": "2026-03-02",
+          "accn": "0001780312-26-000006",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm",
+          "concept": "us-gaap:ProfitLoss",
+          "entry": "sec-xbrl"
+        },
+        {
+          "val": -526330000,
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "form": "10-K",
+          "filed": "2026-03-02",
+          "accn": "0001780312-26-000006",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm",
+          "concept": "us-gaap:ProfitLoss",
+          "entry": "sec-xbrl"
+        },
+        {
+          "val": -461011000,
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "form": "10-K",
+          "filed": "2026-03-02",
+          "accn": "0001780312-26-000006",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm",
+          "concept": "us-gaap:ProfitLoss",
+          "entry": "sec-xbrl"
+        }
+      ]
+    },
+    "operating_cash_flow": {
+      "label": "Cash from operations",
+      "ttm_inputs": {
+        "annual": {
+          "val": -71517000,
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "form": "10-K",
+          "filed": "2026-03-02",
+          "accn": "0001780312-26-000006",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm",
+          "concept": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "entry": "sec-xbrl"
+        },
+        "ytd": {
+          "val": -314477000,
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "form": "10-Q",
+          "filed": "2026-11-09",
+          "accn": "0001193125-26-453759",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm",
+          "concept": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "entry": "sec-xbrl"
+        },
+        "prior_ytd": {
+          "val": -136486000,
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "form": "10-Q",
+          "filed": "2026-11-09",
+          "accn": "0001193125-26-453759",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm",
+          "concept": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "entry": "sec-xbrl"
+        }
+      },
+      "prior_ttm_inputs": {
+        "annual": {
+          "val": -126143000,
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "form": "10-K",
+          "filed": "2026-03-02",
+          "accn": "0001780312-26-000006",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm",
+          "concept": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "entry": "sec-xbrl"
+        },
+        "ytd": {
+          "val": -136486000,
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "form": "10-Q",
+          "filed": "2026-11-09",
+          "accn": "0001193125-26-453759",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm",
+          "concept": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "entry": "sec-xbrl"
+        },
+        "prior_ytd": {
+          "val": -97703000,
+          "start": "2024-01-01",
+          "end": "2024-09-30",
+          "form": "10-Q",
+          "filed": "2025-11-10",
+          "accn": "0001193125-25-274391",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312525274391/asts-20250930.htm",
+          "concept": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "entry": "sec-xbrl"
+        }
+      },
+      "ytd_inputs": {
+        "ytd": {
+          "val": -314477000,
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "form": "10-Q",
+          "filed": "2026-11-09",
+          "accn": "0001193125-26-453759",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm",
+          "concept": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "entry": "sec-xbrl"
+        },
+        "prior_ytd": {
+          "val": -136486000,
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "form": "10-Q",
+          "filed": "2026-11-09",
+          "accn": "0001193125-26-453759",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm",
+          "concept": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "entry": "sec-xbrl"
+        }
+      },
+      "annual_history": [
+        {
+          "val": -80095000,
+          "start": "2021-01-01",
+          "end": "2021-12-31",
+          "form": "10-K",
+          "filed": "2023-03-31",
+          "accn": "0000950170-23-011124",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000095017023011124/asts-20221231.htm",
+          "concept": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "entry": "sec-xbrl"
+        },
+        {
+          "val": -156464000,
+          "start": "2022-01-01",
+          "end": "2022-12-31",
+          "form": "10-K",
+          "filed": "2025-03-03",
+          "accn": "0000950170-25-030909",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000095017025030909/asts-20241231.htm",
+          "concept": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "entry": "sec-xbrl"
+        },
+        {
+          "val": -148942000,
+          "start": "2023-01-01",
+          "end": "2023-12-31",
+          "form": "10-K",
+          "filed": "2026-03-02",
+          "accn": "0001780312-26-000006",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm",
+          "concept": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "entry": "sec-xbrl"
+        },
+        {
+          "val": -126143000,
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "form": "10-K",
+          "filed": "2026-03-02",
+          "accn": "0001780312-26-000006",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm",
+          "concept": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "entry": "sec-xbrl"
+        },
+        {
+          "val": -71517000,
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "form": "10-K",
+          "filed": "2026-03-02",
+          "accn": "0001780312-26-000006",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm",
+          "concept": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "entry": "sec-xbrl"
+        }
+      ]
+    },
+    "capex": {
+      "label": "Capital expenditures",
+      "ttm_inputs": {
+        "annual": {
+          "val": 1064741000,
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "form": "10-K",
+          "filed": "2026-03-02",
+          "accn": "0001780312-26-000006",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm",
+          "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "entry": "sec-xbrl"
+        },
+        "ytd": {
+          "val": 1154196000,
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "form": "10-Q",
+          "filed": "2026-11-09",
+          "accn": "0001193125-26-453759",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm",
+          "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "entry": "sec-xbrl"
+        },
+        "prior_ytd": {
+          "val": 669045000,
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "form": "10-Q",
+          "filed": "2026-11-09",
+          "accn": "0001193125-26-453759",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm",
+          "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "entry": "sec-xbrl"
+        }
+      },
+      "prior_ttm_inputs": {
+        "annual": {
+          "val": 174127000,
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "form": "10-K",
+          "filed": "2026-03-02",
+          "accn": "0001780312-26-000006",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm",
+          "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "entry": "sec-xbrl"
+        },
+        "ytd": {
+          "val": 669045000,
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "form": "10-Q",
+          "filed": "2026-11-09",
+          "accn": "0001193125-26-453759",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm",
+          "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "entry": "sec-xbrl"
+        },
+        "prior_ytd": {
+          "val": 92095000,
+          "start": "2024-01-01",
+          "end": "2024-09-30",
+          "form": "10-Q",
+          "filed": "2025-11-10",
+          "accn": "0001193125-25-274391",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312525274391/asts-20250930.htm",
+          "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "entry": "sec-xbrl"
+        }
+      },
+      "ytd_inputs": {
+        "ytd": {
+          "val": 1154196000,
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "form": "10-Q",
+          "filed": "2026-11-09",
+          "accn": "0001193125-26-453759",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm",
+          "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "entry": "sec-xbrl"
+        },
+        "prior_ytd": {
+          "val": 669045000,
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "form": "10-Q",
+          "filed": "2026-11-09",
+          "accn": "0001193125-26-453759",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm",
+          "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "entry": "sec-xbrl"
+        }
+      },
+      "annual_history": [
+        {
+          "val": 15080000,
+          "start": "2021-01-01",
+          "end": "2021-12-31",
+          "form": "10-K",
+          "filed": "2023-03-31",
+          "accn": "0000950170-23-011124",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000095017023011124/asts-20221231.htm",
+          "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "entry": "sec-xbrl"
+        },
+        {
+          "val": 57284000,
+          "start": "2022-01-01",
+          "end": "2022-12-31",
+          "form": "10-K",
+          "filed": "2025-03-03",
+          "accn": "0000950170-25-030909",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000095017025030909/asts-20241231.htm",
+          "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "entry": "sec-xbrl"
+        },
+        {
+          "val": 118807000,
+          "start": "2023-01-01",
+          "end": "2023-12-31",
+          "form": "10-K",
+          "filed": "2026-03-02",
+          "accn": "0001780312-26-000006",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm",
+          "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "entry": "sec-xbrl"
+        },
+        {
+          "val": 174127000,
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "form": "10-K",
+          "filed": "2026-03-02",
+          "accn": "0001780312-26-000006",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm",
+          "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "entry": "sec-xbrl"
+        },
+        {
+          "val": 1064741000,
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "form": "10-K",
+          "filed": "2026-03-02",
+          "accn": "0001780312-26-000006",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm",
+          "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "entry": "sec-xbrl"
+        }
+      ]
+    },
+    "total_operating_costs": {
+      "label": "Total operating costs and expenses",
+      "ttm_inputs": {
+        "annual": {
+          "val": 358631000,
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "form": "10-K",
+          "filed": "2026-03-02",
+          "accn": "0001780312-26-000006",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm",
+          "concept": "us-gaap:OperatingExpenses",
+          "entry": "sec-xbrl"
+        },
+        "ytd": {
+          "val": 704269000,
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "form": "10-Q",
+          "filed": "2026-11-09",
+          "accn": "0001193125-26-453759",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm",
+          "concept": "us-gaap:OperatingExpenses",
+          "entry": "sec-xbrl"
+        },
+        "prior_ytd": {
+          "val": 232049000,
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "form": "10-Q",
+          "filed": "2026-11-09",
+          "accn": "0001193125-26-453759",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm",
+          "concept": "us-gaap:OperatingExpenses",
+          "entry": "sec-xbrl"
+        }
+      },
+      "prior_ttm_inputs": {
+        "annual": {
+          "val": 247180000,
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "form": "10-K",
+          "filed": "2026-03-02",
+          "accn": "0001780312-26-000006",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm",
+          "concept": "us-gaap:OperatingExpenses",
+          "entry": "sec-xbrl"
+        },
+        "ytd": {
+          "val": 232049000,
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "form": "10-Q",
+          "filed": "2026-11-09",
+          "accn": "0001193125-26-453759",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm",
+          "concept": "us-gaap:OperatingExpenses",
+          "entry": "sec-xbrl"
+        },
+        "prior_ytd": {
+          "val": 186538000,
+          "start": "2024-01-01",
+          "end": "2024-09-30",
+          "form": "10-Q",
+          "filed": "2025-11-10",
+          "accn": "0001193125-25-274391",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312525274391/asts-20250930.htm",
+          "concept": "us-gaap:OperatingExpenses",
+          "entry": "sec-xbrl"
+        }
+      },
+      "ytd_inputs": {
+        "ytd": {
+          "val": 704269000,
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "form": "10-Q",
+          "filed": "2026-11-09",
+          "accn": "0001193125-26-453759",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm",
+          "concept": "us-gaap:OperatingExpenses",
+          "entry": "sec-xbrl"
+        },
+        "prior_ytd": {
+          "val": 232049000,
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "form": "10-Q",
+          "filed": "2026-11-09",
+          "accn": "0001193125-26-453759",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm",
+          "concept": "us-gaap:OperatingExpenses",
+          "entry": "sec-xbrl"
+        }
+      },
+      "annual_history": [
+        {
+          "val": 91588000,
+          "start": "2021-01-01",
+          "end": "2021-12-31",
+          "form": "10-K",
+          "filed": "2023-03-31",
+          "accn": "0000950170-23-011124",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000095017023011124/asts-20221231.htm",
+          "concept": "us-gaap:OperatingExpenses",
+          "entry": "sec-xbrl"
+        },
+        {
+          "val": 159589000,
+          "start": "2022-01-01",
+          "end": "2022-12-31",
+          "form": "10-K",
+          "filed": "2025-03-03",
+          "accn": "0000950170-25-030909",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000095017025030909/asts-20241231.htm",
+          "concept": "us-gaap:OperatingExpenses",
+          "entry": "sec-xbrl"
+        },
+        {
+          "val": 222367000,
+          "start": "2023-01-01",
+          "end": "2023-12-31",
+          "form": "10-K",
+          "filed": "2026-03-02",
+          "accn": "0001780312-26-000006",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm",
+          "concept": "us-gaap:OperatingExpenses",
+          "entry": "sec-xbrl"
+        },
+        {
+          "val": 247180000,
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "form": "10-K",
+          "filed": "2026-03-02",
+          "accn": "0001780312-26-000006",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm",
+          "concept": "us-gaap:OperatingExpenses",
+          "entry": "sec-xbrl"
+        },
+        {
+          "val": 358631000,
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "form": "10-K",
+          "filed": "2026-03-02",
+          "accn": "0001780312-26-000006",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm",
+          "concept": "us-gaap:OperatingExpenses",
+          "entry": "sec-xbrl"
+        }
+      ]
+    }
+  },
+  "balance": {
+    "as_of": "2026-09-30",
+    "cash": {
+      "label": "Cash and short-term investments",
+      "components": [
+        {
+          "label": "Cash and cash equivalents",
+          "val": 2798911000,
+          "end": "2026-09-30",
+          "form": "10-Q",
+          "filed": "2026-11-09",
+          "accn": "0001193125-26-453759",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm",
+          "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+          "entry": "sec-xbrl"
+        }
+      ]
+    },
+    "debt": {
+      "label": "Total debt",
+      "components": [
+        {
+          "label": "Current portion of long-term debt",
+          "val": 8788000,
+          "end": "2026-09-30",
+          "form": "10-Q",
+          "filed": "2026-11-09",
+          "accn": "0001193125-26-453759",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm",
+          "concept": "us-gaap:LongTermDebtCurrent",
+          "entry": "sec-xbrl"
+        },
+        {
+          "label": "Long-term debt, net",
+          "val": 4083709000,
+          "end": "2026-09-30",
+          "form": "10-Q",
+          "filed": "2026-11-09",
+          "accn": "0001193125-26-453759",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm",
+          "concept": "us-gaap:LongTermDebtNoncurrent",
+          "entry": "sec-xbrl"
+        }
+      ]
+    }
+  },
+  "shares": {
+    "label": "Shares outstanding (all classes)",
+    "as_of": "2026-11-05",
+    "classes": [
+      {
+        "class": "Class A",
+        "val": 300731460,
+        "end": "2026-11-05",
+        "form": "10-Q",
+        "filed": "2026-11-09",
+        "accn": "0001193125-26-453759",
+        "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm",
+        "concept": "dei:EntityCommonStockSharesOutstanding",
+        "entry": "sec-xbrl"
+      },
+      {
+        "class": "Class B",
+        "val": 11215111,
+        "end": "2026-11-05",
+        "form": "10-Q",
+        "filed": "2026-11-09",
+        "accn": "0001193125-26-453759",
+        "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm",
+        "concept": "dei:EntityCommonStockSharesOutstanding",
+        "entry": "sec-xbrl"
+      },
+      {
+        "class": "Class C",
+        "val": 78163078,
+        "end": "2026-11-05",
+        "form": "10-Q",
+        "filed": "2026-11-09",
+        "accn": "0001193125-26-453759",
+        "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm",
+        "concept": "dei:EntityCommonStockSharesOutstanding",
+        "entry": "sec-xbrl"
+      }
+    ]
+  }
+}

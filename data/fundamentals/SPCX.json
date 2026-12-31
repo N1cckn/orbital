@@ -1,0 +1,712 @@
+{
+  "ticker": "SPCX",
+  "cik": "0001181412",
+  "entity_name": "Space Exploration Technologies Corp.",
+  "source": "SEC EDGAR (XBRL company facts and filing documents)",
+  "fetched_at": "2026-12-31T10:17:23.581Z",
+  "latest_report": {
+    "form": "10-Q",
+    "filed": "2026-10-22",
+    "period": "2026-09-30",
+    "accn": "0001628280-26-066880",
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm"
+  },
+  "flow": {
+    "revenue": {
+      "label": "Revenue",
+      "ttm_inputs": {
+        "annual": {
+          "val": 18674000000,
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "form": "424B4",
+          "filed": "2026-06-12",
+          "accn": "0001628280-26-042639",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+          "concept": null,
+          "entry": "hand-entered",
+          "where": "Summary Historical Consolidated Financial and Operating Data, Statements of Operations Data: Revenue"
+        },
+        "ytd": {
+          "val": 27083000000,
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "form": "10-Q",
+          "filed": "2026-10-22",
+          "accn": "0001628280-26-066880",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+          "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "entry": "sec-xbrl"
+        },
+        "prior_ytd": {
+          "val": 13714000000,
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "form": "10-Q",
+          "filed": "2026-10-22",
+          "accn": "0001628280-26-066880",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+          "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "entry": "sec-xbrl"
+        }
+      },
+      "prior_ttm_inputs": null,
+      "ytd_inputs": {
+        "ytd": {
+          "val": 27083000000,
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "form": "10-Q",
+          "filed": "2026-10-22",
+          "accn": "0001628280-26-066880",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+          "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "entry": "sec-xbrl"
+        },
+        "prior_ytd": {
+          "val": 13714000000,
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "form": "10-Q",
+          "filed": "2026-10-22",
+          "accn": "0001628280-26-066880",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+          "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "entry": "sec-xbrl"
+        }
+      },
+      "annual_history": [
+        {
+          "val": 10387000000,
+          "start": "2023-01-01",
+          "end": "2023-12-31",
+          "form": "424B4",
+          "filed": "2026-06-12",
+          "accn": "0001628280-26-042639",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+          "concept": null,
+          "entry": "hand-entered",
+          "where": "Summary Historical Consolidated Financial and Operating Data, Statements of Operations Data: Revenue"
+        },
+        {
+          "val": 14015000000,
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "form": "424B4",
+          "filed": "2026-06-12",
+          "accn": "0001628280-26-042639",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+          "concept": null,
+          "entry": "hand-entered",
+          "where": "Summary Historical Consolidated Financial and Operating Data, Statements of Operations Data: Revenue"
+        },
+        {
+          "val": 18674000000,
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "form": "424B4",
+          "filed": "2026-06-12",
+          "accn": "0001628280-26-042639",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+          "concept": null,
+          "entry": "hand-entered",
+          "where": "Summary Historical Consolidated Financial and Operating Data, Statements of Operations Data: Revenue"
+        }
+      ]
+    },
+    "cost_of_revenue": {
+      "label": "Cost of revenue",
+      "ttm_inputs": {
+        "annual": {
+          "val": 9451000000,
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "form": "424B4",
+          "filed": "2026-06-12",
+          "accn": "0001628280-26-042639",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+          "concept": null,
+          "entry": "hand-entered",
+          "where": "Management's Discussion and Analysis, Results of Operations table: Cost of revenue"
+        },
+        "ytd": {
+          "val": 11361000000,
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "form": "10-Q",
+          "filed": "2026-10-22",
+          "accn": "0001628280-26-066880",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+          "concept": "us-gaap:CostOfRevenue",
+          "entry": "sec-xbrl"
+        },
+        "prior_ytd": {
+          "val": 6949000000,
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "form": "10-Q",
+          "filed": "2026-10-22",
+          "accn": "0001628280-26-066880",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+          "concept": "us-gaap:CostOfRevenue",
+          "entry": "sec-xbrl"
+        }
+      },
+      "prior_ttm_inputs": null,
+      "ytd_inputs": {
+        "ytd": {
+          "val": 11361000000,
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "form": "10-Q",
+          "filed": "2026-10-22",
+          "accn": "0001628280-26-066880",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+          "concept": "us-gaap:CostOfRevenue",
+          "entry": "sec-xbrl"
+        },
+        "prior_ytd": {
+          "val": 6949000000,
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "form": "10-Q",
+          "filed": "2026-10-22",
+          "accn": "0001628280-26-066880",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+          "concept": "us-gaap:CostOfRevenue",
+          "entry": "sec-xbrl"
+        }
+      },
+      "annual_history": [
+        {
+          "val": 7996000000,
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "form": "424B4",
+          "filed": "2026-06-12",
+          "accn": "0001628280-26-042639",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+          "concept": null,
+          "entry": "hand-entered",
+          "where": "Management's Discussion and Analysis, Results of Operations table: Cost of revenue"
+        },
+        {
+          "val": 9451000000,
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "form": "424B4",
+          "filed": "2026-06-12",
+          "accn": "0001628280-26-042639",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+          "concept": null,
+          "entry": "hand-entered",
+          "where": "Management's Discussion and Analysis, Results of Operations table: Cost of revenue"
+        }
+      ]
+    },
+    "operating_income": {
+      "label": "Operating income",
+      "ttm_inputs": {
+        "annual": {
+          "val": -2589000000,
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "form": "424B4",
+          "filed": "2026-06-12",
+          "accn": "0001628280-26-042639",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+          "concept": null,
+          "entry": "hand-entered",
+          "where": "Statements of Operations Data: Income (loss) from operations"
+        },
+        "ytd": {
+          "val": 705000000,
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "form": "10-Q",
+          "filed": "2026-10-22",
+          "accn": "0001628280-26-066880",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+          "concept": "us-gaap:OperatingIncomeLoss",
+          "entry": "sec-xbrl"
+        },
+        "prior_ytd": {
+          "val": -1216000000,
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "form": "10-Q",
+          "filed": "2026-10-22",
+          "accn": "0001628280-26-066880",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+          "concept": "us-gaap:OperatingIncomeLoss",
+          "entry": "sec-xbrl"
+        }
+      },
+      "prior_ttm_inputs": null,
+      "ytd_inputs": {
+        "ytd": {
+          "val": 705000000,
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "form": "10-Q",
+          "filed": "2026-10-22",
+          "accn": "0001628280-26-066880",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+          "concept": "us-gaap:OperatingIncomeLoss",
+          "entry": "sec-xbrl"
+        },
+        "prior_ytd": {
+          "val": -1216000000,
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "form": "10-Q",
+          "filed": "2026-10-22",
+          "accn": "0001628280-26-066880",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+          "concept": "us-gaap:OperatingIncomeLoss",
+          "entry": "sec-xbrl"
+        }
+      },
+      "annual_history": [
+        {
+          "val": -3505000000,
+          "start": "2023-01-01",
+          "end": "2023-12-31",
+          "form": "424B4",
+          "filed": "2026-06-12",
+          "accn": "0001628280-26-042639",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+          "concept": null,
+          "entry": "hand-entered",
+          "where": "Statements of Operations Data: Income (loss) from operations"
+        },
+        {
+          "val": 466000000,
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "form": "424B4",
+          "filed": "2026-06-12",
+          "accn": "0001628280-26-042639",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+          "concept": null,
+          "entry": "hand-entered",
+          "where": "Statements of Operations Data: Income (loss) from operations"
+        },
+        {
+          "val": -2589000000,
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "form": "424B4",
+          "filed": "2026-06-12",
+          "accn": "0001628280-26-042639",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+          "concept": null,
+          "entry": "hand-entered",
+          "where": "Statements of Operations Data: Income (loss) from operations"
+        }
+      ]
+    },
+    "net_income": {
+      "label": "Net income",
+      "ttm_inputs": {
+        "annual": {
+          "val": -4937000000,
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "form": "424B4",
+          "filed": "2026-06-12",
+          "accn": "0001628280-26-042639",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+          "concept": null,
+          "entry": "hand-entered",
+          "where": "Statements of Operations Data: Net income (loss)"
+        },
+        "ytd": {
+          "val": -413000000,
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "form": "10-Q",
+          "filed": "2026-10-22",
+          "accn": "0001628280-26-066880",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+          "concept": "us-gaap:NetIncomeLoss",
+          "entry": "sec-xbrl"
+        },
+        "prior_ytd": {
+          "val": -2590000000,
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "form": "10-Q",
+          "filed": "2026-10-22",
+          "accn": "0001628280-26-066880",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+          "concept": "us-gaap:NetIncomeLoss",
+          "entry": "sec-xbrl"
+        }
+      },
+      "prior_ttm_inputs": null,
+      "ytd_inputs": {
+        "ytd": {
+          "val": -413000000,
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "form": "10-Q",
+          "filed": "2026-10-22",
+          "accn": "0001628280-26-066880",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+          "concept": "us-gaap:NetIncomeLoss",
+          "entry": "sec-xbrl"
+        },
+        "prior_ytd": {
+          "val": -2590000000,
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "form": "10-Q",
+          "filed": "2026-10-22",
+          "accn": "0001628280-26-066880",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+          "concept": "us-gaap:NetIncomeLoss",
+          "entry": "sec-xbrl"
+        }
+      },
+      "annual_history": [
+        {
+          "val": -4628000000,
+          "start": "2023-01-01",
+          "end": "2023-12-31",
+          "form": "424B4",
+          "filed": "2026-06-12",
+          "accn": "0001628280-26-042639",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+          "concept": null,
+          "entry": "hand-entered",
+          "where": "Statements of Operations Data: Net income (loss)"
+        },
+        {
+          "val": 791000000,
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "form": "424B4",
+          "filed": "2026-06-12",
+          "accn": "0001628280-26-042639",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+          "concept": null,
+          "entry": "hand-entered",
+          "where": "Statements of Operations Data: Net income (loss)"
+        },
+        {
+          "val": -4937000000,
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "form": "424B4",
+          "filed": "2026-06-12",
+          "accn": "0001628280-26-042639",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+          "concept": null,
+          "entry": "hand-entered",
+          "where": "Statements of Operations Data: Net income (loss)"
+        }
+      ]
+    },
+    "operating_cash_flow": {
+      "label": "Cash from operations",
+      "ttm_inputs": {
+        "annual": {
+          "val": 6785000000,
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "form": "424B4",
+          "filed": "2026-06-12",
+          "accn": "0001628280-26-042639",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+          "concept": null,
+          "entry": "hand-entered",
+          "where": "Statement of Cash Flows Data: Net cash provided by operating activities"
+        },
+        "ytd": {
+          "val": 13097000000,
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "form": "10-Q",
+          "filed": "2026-10-22",
+          "accn": "0001628280-26-066880",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+          "concept": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "entry": "sec-xbrl"
+        },
+        "prior_ytd": {
+          "val": 4120000000,
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "form": "10-Q",
+          "filed": "2026-10-22",
+          "accn": "0001628280-26-066880",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+          "concept": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "entry": "sec-xbrl"
+        }
+      },
+      "prior_ttm_inputs": null,
+      "ytd_inputs": {
+        "ytd": {
+          "val": 13097000000,
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "form": "10-Q",
+          "filed": "2026-10-22",
+          "accn": "0001628280-26-066880",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+          "concept": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "entry": "sec-xbrl"
+        },
+        "prior_ytd": {
+          "val": 4120000000,
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "form": "10-Q",
+          "filed": "2026-10-22",
+          "accn": "0001628280-26-066880",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+          "concept": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "entry": "sec-xbrl"
+        }
+      },
+      "annual_history": [
+        {
+          "val": 4520000000,
+          "start": "2023-01-01",
+          "end": "2023-12-31",
+          "form": "424B4",
+          "filed": "2026-06-12",
+          "accn": "0001628280-26-042639",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+          "concept": null,
+          "entry": "hand-entered",
+          "where": "Statement of Cash Flows Data: Net cash provided by operating activities"
+        },
+        {
+          "val": 5776000000,
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "form": "424B4",
+          "filed": "2026-06-12",
+          "accn": "0001628280-26-042639",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+          "concept": null,
+          "entry": "hand-entered",
+          "where": "Statement of Cash Flows Data: Net cash provided by operating activities"
+        },
+        {
+          "val": 6785000000,
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "form": "424B4",
+          "filed": "2026-06-12",
+          "accn": "0001628280-26-042639",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+          "concept": null,
+          "entry": "hand-entered",
+          "where": "Statement of Cash Flows Data: Net cash provided by operating activities"
+        }
+      ]
+    },
+    "capex": {
+      "label": "Capital expenditures",
+      "ttm_inputs": {
+        "annual": {
+          "val": 20737000000,
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "form": "424B4",
+          "filed": "2026-06-12",
+          "accn": "0001628280-26-042639",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+          "concept": null,
+          "entry": "hand-entered",
+          "where": "Consolidated Statements of Cash Flows: Purchases of property, plant, and equipment"
+        },
+        "ytd": {
+          "val": 48069000000,
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "form": "10-Q",
+          "filed": "2026-10-22",
+          "accn": "0001628280-26-066880",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+          "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "entry": "sec-xbrl"
+        },
+        "prior_ytd": {
+          "val": 13846000000,
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "form": "10-Q",
+          "filed": "2026-10-22",
+          "accn": "0001628280-26-066880",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+          "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "entry": "sec-xbrl"
+        }
+      },
+      "prior_ttm_inputs": null,
+      "ytd_inputs": {
+        "ytd": {
+          "val": 48069000000,
+          "start": "2026-01-01",
+          "end": "2026-09-30",
+          "form": "10-Q",
+          "filed": "2026-10-22",
+          "accn": "0001628280-26-066880",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+          "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "entry": "sec-xbrl"
+        },
+        "prior_ytd": {
+          "val": 13846000000,
+          "start": "2025-01-01",
+          "end": "2025-09-30",
+          "form": "10-Q",
+          "filed": "2026-10-22",
+          "accn": "0001628280-26-066880",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+          "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "entry": "sec-xbrl"
+        }
+      },
+      "annual_history": [
+        {
+          "val": 4415000000,
+          "start": "2023-01-01",
+          "end": "2023-12-31",
+          "form": "424B4",
+          "filed": "2026-06-12",
+          "accn": "0001628280-26-042639",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+          "concept": null,
+          "entry": "hand-entered",
+          "where": "Consolidated Statements of Cash Flows: Purchases of property, plant, and equipment"
+        },
+        {
+          "val": 11163000000,
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "form": "424B4",
+          "filed": "2026-06-12",
+          "accn": "0001628280-26-042639",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+          "concept": null,
+          "entry": "hand-entered",
+          "where": "Consolidated Statements of Cash Flows: Purchases of property, plant, and equipment"
+        },
+        {
+          "val": 20737000000,
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "form": "424B4",
+          "filed": "2026-06-12",
+          "accn": "0001628280-26-042639",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+          "concept": null,
+          "entry": "hand-entered",
+          "where": "Consolidated Statements of Cash Flows: Purchases of property, plant, and equipment"
+        }
+      ]
+    }
+  },
+  "balance": {
+    "as_of": "2026-09-30",
+    "cash": {
+      "label": "Cash and short-term investments",
+      "components": [
+        {
+          "label": "Cash and cash equivalents",
+          "val": 51294000000,
+          "end": "2026-09-30",
+          "form": "10-Q",
+          "filed": "2026-10-22",
+          "accn": "0001628280-26-066880",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+          "concept": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+          "entry": "sec-xbrl"
+        },
+        {
+          "label": "Marketable securities",
+          "val": 38561000000,
+          "end": "2026-09-30",
+          "form": "10-Q",
+          "filed": "2026-10-22",
+          "accn": "0001628280-26-066880",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+          "concept": "us-gaap:MarketableSecuritiesCurrent",
+          "entry": "sec-xbrl"
+        }
+      ]
+    },
+    "debt": {
+      "label": "Total debt",
+      "components": [
+        {
+          "label": "Debt and finance leases, current",
+          "val": 2698000000,
+          "end": "2026-09-30",
+          "form": "10-Q",
+          "filed": "2026-10-22",
+          "accn": "0001628280-26-066880",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+          "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligationsCurrent",
+          "entry": "sec-xbrl"
+        },
+        {
+          "label": "Debt and finance leases, net of current",
+          "val": 36146000000,
+          "end": "2026-09-30",
+          "form": "10-Q",
+          "filed": "2026-10-22",
+          "accn": "0001628280-26-066880",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+          "concept": "us-gaap:LongTermDebtAndCapitalLeaseObligations",
+          "entry": "sec-xbrl"
+        }
+      ]
+    },
+    "backlog": {
+      "label": "Contracted backlog (remaining performance obligations)",
+      "val": 62959000000,
+      "end": "2026-09-30",
+      "form": "10-Q",
+      "filed": "2026-10-22",
+      "accn": "0001628280-26-066880",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+      "concept": "us-gaap:RevenueRemainingPerformanceObligation",
+      "entry": "sec-xbrl"
+    }
+  },
+  "shares": {
+    "label": "Shares outstanding (all classes)",
+    "as_of": "2026-10-15",
+    "classes": [
+      {
+        "class": "Class A",
+        "val": 8246541218,
+        "end": "2026-10-15",
+        "form": "10-Q",
+        "filed": "2026-10-22",
+        "accn": "0001628280-26-066880",
+        "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+        "concept": "dei:EntityCommonStockSharesOutstanding",
+        "entry": "sec-xbrl"
+      },
+      {
+        "class": "Class B",
+        "val": 5334522491,
+        "end": "2026-10-15",
+        "form": "10-Q",
+        "filed": "2026-10-22",
+        "accn": "0001628280-26-066880",
+        "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+        "concept": "dei:EntityCommonStockSharesOutstanding",
+        "entry": "sec-xbrl"
+      }
+    ]
+  }
+}
