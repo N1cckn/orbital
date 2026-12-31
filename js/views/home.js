@@ -128,7 +128,8 @@ export async function renderHome(root) {
     // NASA publishes one Blue Marble photograph per month, so snow and vegetation match the season.
     const month = String(new Date().getUTCMonth() + 1).padStart(2, '0');
     globe = await createGlobe(canvas, groups, {
-      stage: root.querySelector('#globe-stage'), startRunning: !reduceMotion, onPick: (ticker, name) => select(ticker, name),
+      stage: root.querySelector('#globe-stage'), startRunning: !reduceMotion,
+      confineToStage: () => window.matchMedia('(max-width: 860px)').matches, onPick: (ticker, name) => select(ticker, name),
       skyCanvas: root.querySelector('#sky'), earthCanvas: root.querySelector('#earth'), stars,
       textures: (kind, size) => (kind === 'day' ? `assets/earth/day-${month}-${size}.jpg` : `assets/earth/night-${size}.jpg`),
     });

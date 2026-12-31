@@ -267,7 +267,8 @@ select { padding: 9px 34px 9px 12px; border: 1px solid var(--ink); border-radius
   .globe-page { display: flex; flex-direction: column; padding-top: 108px; gap: 18px; }
   .globe-side { display: contents; }
   .globe-intro { order: 1; position: relative; z-index: 2; }
-  .globe-stage { order: 2; flex: 1 0 44vh; }
+  /* A square as wide as the screen (capped on tablets), so the globe has its own space between the text. */
+  .globe-stage { order: 2; flex: 1 0 clamp(300px, calc(100vw - 32px), 560px); }
   .globe-legend { order: 3; position: relative; z-index: 2; }
   .globe-note { order: 4; position: relative; z-index: 2; max-width: none; }
   .legend-item { max-width: none; }

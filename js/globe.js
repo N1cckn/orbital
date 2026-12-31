@@ -76,7 +76,7 @@ function makeSprite(color, scale) {
  * @param options  { onPick(ticker, satelliteName), startRunning, stage: element the globe is
  *                   centered in, skyCanvas, earthCanvas, stars (catalogue), textures(size) }
  */
-export async function createGlobe(canvas, groups, { onPick = () => {}, startRunning = true, stage = null, skyCanvas = null, earthCanvas = null, stars = null, textures = null } = {}) {
+export async function createGlobe(canvas, groups, { onPick = () => {}, startRunning = true, stage = null, confineToStage = null, skyCanvas = null, earthCanvas = null, stars = null, textures = null } = {}) {
   const ctx = canvas.getContext('2d');
   if (!ctx) throw new Error('canvas is not available');
   const skyCtx = skyCanvas?.getContext('2d') ?? null;
@@ -133,6 +133,7 @@ export async function createGlobe(canvas, groups, { onPick = () => {}, startRunn
   // slow to draw; if a refresh holds up the next frame, Earth is drawn with fewer pixels.
   const EARTH_REFRESH_MS = 70;
   let earthScale = 1, earthDrawnAt = -1e9, earthJustDrawn = false, earthSlow = 0;
+  let confined = false, stageTop = 0, stageBottom = 0;
 
   function resize() {
     const rect = canvas.getBoundingClientRect();
@@ -143,7 +144,11 @@ export async function createGlobe(canvas, groups, { onPick = () => {}, startRunn
     const s = (stage ?? canvas).getBoundingClientRect();
     cx = s.left - rect.left + s.width / 2;
     cy = s.top - rect.top + s.height / 2;
-    R = Math.max(40, Math.round(Math.min(s.width, s.height) / 2 / 1.16));
+    // On a phone the globe sits between blocks of text. There it is kept inside its own space,
+    // so no satellite is drawn over the words above or below it.
+    confined = Boolean(confineToStage?.());
+    stageTop = s.top - rect.top; stageBottom = stageTop + s.height;
+    R = Math.max(40, Math.round(Math.min(s.width, s.height) / 2 / (confined ? 1.22 : 1.16)));
     if (skyCanvas) { skyCanvas.width = width * dpr; skyCanvas.height = height * dpr; }
     skyKey = '';
     sprites = groups.map((g) => makeSprite(g.color, dpr));
@@ -354,6 +359,24 @@ export async function createGlobe(canvas, groups, { onPick = () => {}, startRunn
     placeSatellites(date);
     drawTrails();
     drawSatellites();
+    if (confined) fadeOutsideStage();
+  }
+
+  /** Erase anything drawn above or below the globe's own space, with a soft edge. */
+  function fadeOutsideStage() {
+    const soft = 18;
+    ctx.globalCompositeOperation = 'destination-out';
+    for (const [edge, away] of [[stageTop, -1], [stageBottom, 1]]) {
+      const fade = ctx.createLinearGradient(0, edge - away * soft, 0, edge);
+      fade.addColorStop(0, 'rgba(0,0,0,0)');
+      fade.addColorStop(1, 'rgba(0,0,0,1)');
+      ctx.fillStyle = fade;
+      ctx.fillRect(0, Math.min(edge - away * soft, edge), width, soft);
+      ctx.fillStyle = '#000';
+      if (away < 0) ctx.fillRect(0, 0, width, Math.max(0, edge));
+      else ctx.fillRect(0, edge, width, Math.max(0, height - edge));
+    }
+    ctx.globalCompositeOperation = 'source-over';
   }
 
   function tick(now) {
@@ -421,6 +444,16 @@ export async function createGlobe(canvas, groups, { onPick = () => {}, startRunn
   canvas.addEventListener('pointercancel', () => { dragging = false; });
   canvas.addEventListener('keydown', onKey);
   window.addEventListener('resize', onResize);
+  // The page can change height without the window changing size (fonts arriving, a phone's
+  // toolbar sliding away). Without this the picture would be stretched to the new height.
+  const watcher = typeof ResizeObserver === 'function' ? new ResizeObserver(() => {
+    const rect = canvas.getBoundingClientRect(), s = (stage ?? canvas).getBoundingClientRect();
+    const key = `${Math.round(rect.width)}|${Math.round(rect.height)}|${Math.round(s.top - rect.top)}|${Math.round(s.width)}|${Math.round(s.height)}`;
+    if (key !== sizeKey) { sizeKey = key; onResize(); }
+  }) : null;
+  let sizeKey = '';
+  watcher?.observe(canvas);
+  if (stage) watcher?.observe(stage);
 
   resize();
   render();
@@ -447,6 +480,7 @@ export async function createGlobe(canvas, groups, { onPick = () => {}, startRunn
       destroyed = true;
       cancelAnimationFrame(frame);
       window.removeEventListener('resize', onResize);
+      watcher?.disconnect();
       earth?.destroy();
     },
   };
