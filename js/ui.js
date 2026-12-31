@@ -53,9 +53,11 @@ function hideTip() {
   tipFor = null;
 }
 
+let tipShownAt = 0;
 function showTip(button) {
   const t = TERMS[button.dataset.term];
   if (!t) return;
+  tipShownAt = performance.now();
   if (!tip) {
     tip = document.createElement('div');
     tip.id = 'term-tip';
@@ -85,7 +87,9 @@ export function installTermTips() {
   document.addEventListener('click', (e) => { const b = from(e); if (b) { if (tipFor === b && !tip.hidden && e.detail === 0) hideTip(); else showTip(b); } else hideTip(); });
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') hideTip(); });
   window.addEventListener('hashchange', hideTip);
-  window.addEventListener('scroll', hideTip, { passive: true });
+  // Scrolling away hides the note. But reaching a term with the Tab key makes the page scroll to
+  // it by itself, and that scroll must not hide the note that has just appeared.
+  window.addEventListener('scroll', () => { if (performance.now() - tipShownAt > 400) hideTip(); }, { passive: true });
 }
 
 /** Company color as a CSS variable reference (the colors themselves live in css/site.css). */

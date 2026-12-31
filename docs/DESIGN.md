@@ -86,7 +86,15 @@ Choices made:
 
 If the browser cannot draw the photographs, the globe falls back to a plain drawn map with the same satellites. If it cannot run at all, a still picture is shown.
 
-## Globe honesty notes
+## Light and dark pages
+
+The globe page is always a night sky. Every other page comes in a light and a dark version, switched with the "Dark mode" / "Light mode" button at the top right.
+
+- A visitor who has never pressed the button gets whichever their device is set to. Once they press it, the choice is remembered on that device.
+- The button is not shown on the globe page, because that page does not change.
+- The dark version is a neutral near-black (`#0b0c0f`), not navy, to sit with the globe's black sky. It uses the same dark steps of the five company colors as the globe, checked again against this background (worst pair 11.5 for color-blind viewers, 19.0 for normal vision, all five above 3:1 contrast).
+- Both versions pass the automated accessibility scan on every page at laptop and phone widths.
+
 
 - Every dot is a real, tracked satellite. Its position is calculated from its published orbit (CelesTrak) with SGP4, the standard orbit model.
 - It is **not** a live feed. The date of the orbit data is shown under the company list.

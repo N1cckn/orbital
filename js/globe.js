@@ -386,7 +386,9 @@ export async function createGlobe(canvas, groups, { onPick = () => {}, startRunn
     last = now;
     if (earthJustDrawn) {
       earthJustDrawn = false;
-      if (gap > 50 && earthScale > 0.4) {
+      // Only judged while the globe is moving: a single redraw while paused, or a long stall
+      // (the tab was in the background), says nothing about how fast this computer can draw.
+      if ((running || dragging) && gap > 50 && gap < 400 && earthScale > 0.4) {
         if (++earthSlow >= 3) { earthScale = earthScale > 0.7 ? 0.6 : 0.4; earthSlow = 0; }
       } else earthSlow = 0;
     }

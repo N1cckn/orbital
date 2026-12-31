@@ -18,6 +18,7 @@ ORBITAL asks one question about each company: is it worth its price? It covers R
 - **Companies.** One page per company, always in the same order: the question, three key numbers, one chart, a valuation model with sliders, risk flags, upcoming events, and the full financials with a source link for every figure.
 - **Compare.** Two companies side by side on six measures, with a plain warning whenever the comparison is not like for like.
 - **About.** Where the numbers come from, how the model works and what it leaves out.
+- **Light or dark.** Every page except the globe can be read light or dark; the button is at the top right and follows the visitor's device until they choose.
 
 ## The rule the site is built on
 

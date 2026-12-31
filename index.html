@@ -10,10 +10,16 @@
   <link rel="preload" href="assets/fonts/IBMPlexSans-SemiBold-Latin1.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/site.css">
   <script>
-    // Pick the dark sky for the globe page before anything is drawn, so there is no flash.
+    // Pick the colors before anything is drawn, so there is no flash: the dark sky for the globe page,
+    // and light or dark for the other pages.
     (function () {
       var h = location.hash.replace(/^#\/?/, '');
       if (!h) document.documentElement.classList.add('on-globe');
+      // Light or dark pages: the visitor's own choice if they made one, otherwise their device's setting.
+      var t = null;
+      try { t = localStorage.getItem('orbital-theme'); } catch (e) {}
+      if (t !== 'dark' && t !== 'light') t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.dataset.theme = t;
       var d = new URLSearchParams(location.search).get('direction');
       if (d) document.documentElement.dataset.direction = d;
     })();
@@ -30,6 +36,7 @@
       <a data-route="compare" href="#/compare/RKLB/LMT">Compare</a>
       <a data-route="about" href="#/about">About</a>
     </nav>
+    <button type="button" class="quiet theme-toggle" id="theme-toggle" hidden>Dark mode</button>
   </header>
   <main id="app" tabindex="-1">
     <noscript>

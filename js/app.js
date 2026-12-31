@@ -20,6 +20,31 @@ function parse() {
 
 const navigate = (hash) => { location.hash = hash; };
 
+// ---- Light and dark pages ------------------------------------------------------------------
+// index.html has already picked one before the page was drawn. The button switches between them
+// and remembers the choice on this device. Until a visitor chooses, the page follows the device.
+const root = document.documentElement;
+const themeButton = document.getElementById('theme-toggle');
+function showTheme(theme) {
+  root.dataset.theme = theme;
+  if (themeButton) themeButton.textContent = theme === 'dark' ? 'Light mode' : 'Dark mode';
+}
+function storedTheme() {
+  try { const t = localStorage.getItem('orbital-theme'); return t === 'dark' || t === 'light' ? t : null; } catch { return null; }
+}
+if (themeButton) {
+  themeButton.hidden = false;
+  showTheme(root.dataset.theme === 'dark' ? 'dark' : 'light');
+  themeButton.addEventListener('click', () => {
+    const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    showTheme(next);
+    try { localStorage.setItem('orbital-theme', next); } catch { /* the choice lasts for this visit only */ }
+  });
+  window.matchMedia?.('(prefers-color-scheme: dark)').addEventListener?.('change', (e) => {
+    if (!storedTheme()) showTheme(e.matches ? 'dark' : 'light');
+  });
+}
+
 async function route() {
   const mine = ++token;
   const { name, args } = parse();
