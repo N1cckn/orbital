@@ -3,7 +3,7 @@
   "cik": "0001836833",
   "entity_name": "Planet Labs PBC",
   "source": "SEC EDGAR (XBRL company facts and filing documents)",
-  "fetched_at": "2026-12-31T10:17:25.853Z",
+  "fetched_at": "2026-12-31T11:06:08.028Z",
   "latest_report": {
     "form": "10-Q",
     "filed": "2026-12-10",
@@ -279,10 +279,10 @@
           "start": "2022-02-01",
           "end": "2023-01-31",
           "form": "10-K",
-          "filed": "2024-03-29",
-          "accn": "0001836833-24-000037",
-          "url": "https://www.sec.gov/Archives/edgar/data/1836833/000183683324000037/pl-20240131.htm",
-          "concept": "us-gaap:CostOfRevenue",
+          "filed": "2025-03-26",
+          "accn": "0001836833-25-000050",
+          "url": "https://www.sec.gov/Archives/edgar/data/1836833/000183683325000050/pl-20250131.htm",
+          "concept": "us-gaap:CostOfGoodsAndServicesSold",
           "entry": "sec-xbrl"
         },
         {
@@ -290,10 +290,10 @@
           "start": "2023-02-01",
           "end": "2024-01-31",
           "form": "10-K",
-          "filed": "2024-03-29",
-          "accn": "0001836833-24-000037",
-          "url": "https://www.sec.gov/Archives/edgar/data/1836833/000183683324000037/pl-20240131.htm",
-          "concept": "us-gaap:CostOfRevenue",
+          "filed": "2026-03-23",
+          "accn": "0001193125-26-119957",
+          "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526119957/pl-20260131.htm",
+          "concept": "us-gaap:CostOfGoodsAndServicesSold",
           "entry": "sec-xbrl"
         },
         {
@@ -937,7 +937,7 @@
       ]
     },
     "capex": {
-      "label": "Capital expenditures",
+      "label": "Purchases of property and equipment",
       "ttm_inputs": {
         "annual": {
           "val": 76714000,
@@ -1086,6 +1086,160 @@
           "accn": "0001193125-26-119957",
           "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526119957/pl-20260131.htm",
           "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "entry": "sec-xbrl"
+        }
+      ]
+    },
+    "capex_software": {
+      "label": "Capitalized software",
+      "ttm_inputs": {
+        "annual": {
+          "val": 4783000,
+          "start": "2025-02-01",
+          "end": "2026-01-31",
+          "form": "10-K",
+          "filed": "2026-03-23",
+          "accn": "0001193125-26-119957",
+          "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526119957/pl-20260131.htm",
+          "concept": "us-gaap:PaymentsForSoftware",
+          "entry": "sec-xbrl"
+        },
+        "ytd": {
+          "val": 5347000,
+          "start": "2026-02-01",
+          "end": "2026-10-31",
+          "form": "10-Q",
+          "filed": "2026-12-10",
+          "accn": "0001193125-26-493236",
+          "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493236/pl-20261031.htm",
+          "concept": "us-gaap:PaymentsForSoftware",
+          "entry": "sec-xbrl"
+        },
+        "prior_ytd": {
+          "val": 3398000,
+          "start": "2025-02-01",
+          "end": "2025-10-31",
+          "form": "10-Q",
+          "filed": "2026-12-10",
+          "accn": "0001193125-26-493236",
+          "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493236/pl-20261031.htm",
+          "concept": "us-gaap:PaymentsForSoftware",
+          "entry": "sec-xbrl"
+        }
+      },
+      "prior_ttm_inputs": {
+        "annual": {
+          "val": 5322000,
+          "start": "2024-02-01",
+          "end": "2025-01-31",
+          "form": "10-K",
+          "filed": "2026-03-23",
+          "accn": "0001193125-26-119957",
+          "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526119957/pl-20260131.htm",
+          "concept": "us-gaap:PaymentsForSoftware",
+          "entry": "sec-xbrl"
+        },
+        "ytd": {
+          "val": 3398000,
+          "start": "2025-02-01",
+          "end": "2025-10-31",
+          "form": "10-Q",
+          "filed": "2026-12-10",
+          "accn": "0001193125-26-493236",
+          "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493236/pl-20261031.htm",
+          "concept": "us-gaap:PaymentsForSoftware",
+          "entry": "sec-xbrl"
+        },
+        "prior_ytd": {
+          "val": 4145000,
+          "start": "2024-02-01",
+          "end": "2024-10-31",
+          "form": "10-Q",
+          "filed": "2025-12-10",
+          "accn": "0001193125-25-314295",
+          "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312525314295/pl-20251031.htm",
+          "concept": "us-gaap:PaymentsForSoftware",
+          "entry": "sec-xbrl"
+        }
+      },
+      "ytd_inputs": {
+        "ytd": {
+          "val": 5347000,
+          "start": "2026-02-01",
+          "end": "2026-10-31",
+          "form": "10-Q",
+          "filed": "2026-12-10",
+          "accn": "0001193125-26-493236",
+          "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493236/pl-20261031.htm",
+          "concept": "us-gaap:PaymentsForSoftware",
+          "entry": "sec-xbrl"
+        },
+        "prior_ytd": {
+          "val": 3398000,
+          "start": "2025-02-01",
+          "end": "2025-10-31",
+          "form": "10-Q",
+          "filed": "2026-12-10",
+          "accn": "0001193125-26-493236",
+          "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493236/pl-20261031.htm",
+          "concept": "us-gaap:PaymentsForSoftware",
+          "entry": "sec-xbrl"
+        }
+      },
+      "annual_history": [
+        {
+          "val": 4618000,
+          "start": "2021-02-01",
+          "end": "2022-01-31",
+          "form": "10-K",
+          "filed": "2024-03-29",
+          "accn": "0001836833-24-000037",
+          "url": "https://www.sec.gov/Archives/edgar/data/1836833/000183683324000037/pl-20240131.htm",
+          "concept": "us-gaap:PaymentsForSoftware",
+          "entry": "sec-xbrl"
+        },
+        {
+          "val": 2320000,
+          "start": "2022-02-01",
+          "end": "2023-01-31",
+          "form": "10-K",
+          "filed": "2025-03-26",
+          "accn": "0001836833-25-000050",
+          "url": "https://www.sec.gov/Archives/edgar/data/1836833/000183683325000050/pl-20250131.htm",
+          "concept": "us-gaap:PaymentsForSoftware",
+          "entry": "sec-xbrl"
+        },
+        {
+          "val": 4419000,
+          "start": "2023-02-01",
+          "end": "2024-01-31",
+          "form": "10-K",
+          "filed": "2026-03-23",
+          "accn": "0001193125-26-119957",
+          "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526119957/pl-20260131.htm",
+          "concept": "us-gaap:PaymentsForSoftware",
+          "entry": "sec-xbrl"
+        },
+        {
+          "val": 5322000,
+          "start": "2024-02-01",
+          "end": "2025-01-31",
+          "form": "10-K",
+          "filed": "2026-03-23",
+          "accn": "0001193125-26-119957",
+          "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526119957/pl-20260131.htm",
+          "concept": "us-gaap:PaymentsForSoftware",
+          "entry": "sec-xbrl"
+        },
+        {
+          "val": 4783000,
+          "start": "2025-02-01",
+          "end": "2026-01-31",
+          "form": "10-K",
+          "filed": "2026-03-23",
+          "accn": "0001193125-26-119957",
+          "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526119957/pl-20260131.htm",
+          "concept": "us-gaap:PaymentsForSoftware",
           "entry": "sec-xbrl"
         }
       ]

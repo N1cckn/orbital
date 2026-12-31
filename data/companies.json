@@ -12,14 +12,19 @@
       "question": "Is Rocket Lab worth its price?",
       "about": {
         "summary": "Rocket Lab launches satellites on its Electron rocket, builds spacecraft and parts, and since December 2026 owns the Iridium satellite network.",
-        "summary_source_name": "Rocket Lab annual report (Form 10-K) for 2025",
+        "summary_source_name": "Rocket Lab annual report (Form 10-K) for 2025; Iridium purchase: Form 8-K, December 17, 2026",
         "summary_source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm",
         "notices": [
           {
-            "text": "Rocket Lab bought Iridium on December 17, 2026, paying $27.00 in cash plus 0.4 Rocket Lab shares for each Iridium share. The figures on this page come from filings made before the deal closed. They do not include the cash paid, the new shares issued, or Iridium's revenue and debt.",
+            "text": "Rocket Lab bought Iridium on December 17, 2026, paying $27.00 in cash plus 0.4 Rocket Lab shares for each Iridium share. The figures on this page come from filings made before the deal closed. They do not include the cash paid, the new shares issued, or Iridium's revenue and debt. So the market value and the price multiples here pair a share price from after the deal with a share count and debt from before it, and will change when the next report is filed.",
             "source_name": "Rocket Lab Form 8-K, December 17, 2026",
             "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/g086077_8k.htm",
             "compare": true
+          },
+          {
+            "text": "The share count used here is the 632,020,915 common shares on the cover of the latest quarterly report. That cover leaves out 7,451,200 shares pledged under forward sale contracts. Rocket Lab also has 40,951,250 preferred shares, which the report says it treats as common stock when working out earnings per share. Counting both would add about 48 million shares, so the market value shown here is on the low side.",
+            "source_name": "Rocket Lab quarterly report (Form 10-Q) for September 30, 2026, cover page and balance sheet",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm"
           }
         ],
         "risks": [
@@ -33,7 +38,8 @@
             "source_name": "Rocket Lab annual report (Form 10-K) for 2025, Risk Factors",
             "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm"
           }
-        ]
+        ],
+        "summary_second_source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/g086077_8k.htm"
       },
       "globe": {
         "label": "Iridium network",
@@ -62,6 +68,19 @@
             "concept": "LongTermDebtNoncurrent",
             "label": "Long-term borrowings, net"
           }
+        ]
+      },
+      "caveat": {
+        "label": "Before the Iridium deal",
+        "metrics": [
+          "shares",
+          "cash",
+          "debt",
+          "net_debt",
+          "market_cap",
+          "enterprise_value",
+          "price_to_sales",
+          "ev_to_sales"
         ]
       }
     },
@@ -150,9 +169,9 @@
             "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
           },
           {
-            "text": "SpaceX merged with xAI on February 2, 2026 and its reported figures include xAI for earlier years too. It also bought Cursor in August 2026. Some of the revenue growth shown here comes from these deals, not from rockets or Starlink.",
-            "source_name": "SpaceX IPO prospectus (Form 424B4)",
-            "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+            "text": "SpaceX merged with xAI on February 2, 2026 and its reported figures include xAI for earlier years too. It also completed its purchase of Cursor on August 14, 2026. Some of the revenue growth shown here comes from these deals, not from rockets or Starlink.",
+            "source_name": "SpaceX quarterly report (Form 10-Q) for September 30, 2026",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
             "compare": true
           },
           {
@@ -163,12 +182,12 @@
         ],
         "risks": [
           {
-            "text": "Elon Musk held about 82.4% of the voting power after the IPO. SpaceX is a \"controlled company\", so other shareholders have little say.",
-            "source_name": "SpaceX IPO prospectus (Form 424B4)",
+            "text": "Elon Musk held about 82.3% of the voting power after the IPO. SpaceX is a \"controlled company\", so other shareholders have little say.",
+            "source_name": "SpaceX IPO prospectus (Form 424B4): 82.3% is its figure if the underwriters bought their extra shares, which the September 2026 quarterly report says they did",
             "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
           },
           {
-            "text": "Insiders could not sell at the IPO. Large blocks of their shares become free to sell on March 18, May 17 and June 12, 2027.",
+            "text": "Insiders could not sell at the IPO. More of their shares become free to sell in stages: two trading days after SpaceX publishes its results for the last quarter of 2026 and for the first quarter of 2027 (dates not announced yet), and on March 18, May 17 and June 12, 2027. June 12, 2027 is also when Elon Musk's own shares, up to 6.4 billion, are released.",
             "source_name": "SpaceX IPO prospectus (Form 424B4), Shares Eligible for Future Sale",
             "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
           }
@@ -319,6 +338,9 @@
             "concept": "ConvertibleNotesPayable",
             "label": "Convertible notes"
           }
+        ],
+        "capex_software": [
+          "PaymentsForSoftware"
         ]
       }
     }

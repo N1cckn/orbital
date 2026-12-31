@@ -45,7 +45,7 @@ A table of every figure with its source link is in [docs/FIGURES.md](docs/FIGURE
 
 ## The four automated checks
 
-`npm test` runs these with nothing to install beyond Node.js 22. They also run on every push and before every scheduled data update.
+`npm test` runs these (79 tests in all) with nothing to install beyond Node.js 22. They also run on every push and before every scheduled data update.
 
 1. **A displayed ratio must match its inputs.** Each figure is recalculated from the raw stored numbers by separate code and compared with what the site shows.
 2. **Every figure must have a source and a date.**

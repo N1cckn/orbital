@@ -32,7 +32,8 @@ export function metricValue(metric, opts) {
   if (!metric || metric.value == null) {
     return `<span class="na" title="${esc(metric?.unavailable ?? '')}">${NOT_AVAILABLE}</span>`;
   }
-  return esc(formatMetric(metric, opts));
+  const caveat = metric.caveat && opts?.caveat !== false ? ` <span class="caveat">${esc(metric.caveat)}</span>` : '';
+  return esc(formatMetric(metric, opts)) + caveat;
 }
 
 export function metricPeriod(metric) {

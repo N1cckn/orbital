@@ -32,9 +32,9 @@ Latest report used: 10-Q for the period ending Sep 30, 2026, filed Nov 9, 2026. 
 | Cash from operations | Last full fiscal year | -165,521,000 | Jan 1, 2025 to Dec 31, 2025 | 10-K | Feb 26, 2026 | SEC data feed (us-gaap:NetCashProvidedByUsedInOperatingActivities) | [link](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm) |
 | Cash from operations | This fiscal year so far | -127,254,000 | Jan 1, 2026 to Sep 30, 2026 | 10-Q | Nov 9, 2026 | SEC data feed (us-gaap:NetCashProvidedByUsedInOperatingActivities) | [link](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm) |
 | Cash from operations | Same stretch last year | -100,990,000 | Jan 1, 2025 to Sep 30, 2025 | 10-Q | Nov 9, 2026 | SEC data feed (us-gaap:NetCashProvidedByUsedInOperatingActivities) | [link](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm) |
-| Capital expenditures | Last full fiscal year | 156,285,000 | Jan 1, 2025 to Dec 31, 2025 | 10-K | Feb 26, 2026 | SEC data feed (us-gaap:PaymentsToAcquirePropertyPlantAndEquipment) | [link](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm) |
-| Capital expenditures | This fiscal year so far | 84,185,000 | Jan 1, 2026 to Sep 30, 2026 | 10-Q | Nov 9, 2026 | SEC data feed (us-gaap:PaymentsToAcquirePropertyPlantAndEquipment) | [link](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm) |
-| Capital expenditures | Same stretch last year | 106,631,000 | Jan 1, 2025 to Sep 30, 2025 | 10-Q | Nov 9, 2026 | SEC data feed (us-gaap:PaymentsToAcquirePropertyPlantAndEquipment) | [link](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm) |
+| Purchases of property and equipment | Last full fiscal year | 156,285,000 | Jan 1, 2025 to Dec 31, 2025 | 10-K | Feb 26, 2026 | SEC data feed (us-gaap:PaymentsToAcquirePropertyPlantAndEquipment) | [link](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm) |
+| Purchases of property and equipment | This fiscal year so far | 84,185,000 | Jan 1, 2026 to Sep 30, 2026 | 10-Q | Nov 9, 2026 | SEC data feed (us-gaap:PaymentsToAcquirePropertyPlantAndEquipment) | [link](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm) |
+| Purchases of property and equipment | Same stretch last year | 106,631,000 | Jan 1, 2025 to Sep 30, 2025 | 10-Q | Nov 9, 2026 | SEC data feed (us-gaap:PaymentsToAcquirePropertyPlantAndEquipment) | [link](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm) |
 | Revenue (year-earlier, for growth) | Fiscal year before last | 436,214,000 | Jan 1, 2024 to Dec 31, 2024 | 10-K | Feb 26, 2026 | SEC data feed (us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax) | [link](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm) |
 | Revenue (year-earlier, for growth) | Same stretch two years ago | 303,826,000 | Jan 1, 2024 to Sep 30, 2024 | 10-Q | Nov 10, 2025 | SEC data feed (us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax) | [link](https://www.sec.gov/Archives/edgar/data/1819994/000181999425000021/rklb-20250930.htm) |
 | Cash and short-term investments | Cash and cash equivalents | 4,447,665,000 | As of Sep 30, 2026 | 10-Q | Nov 9, 2026 | SEC data feed (us-gaap:CashAndCashEquivalentsAtCarryingValue) | [link](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm) |
@@ -74,7 +74,7 @@ Latest report used: 10-Q for the period ending Sep 30, 2026, filed Nov 9, 2026. 
 | Cash and short-term investments | $4.6B | 4,607,955,000 | As of Sep 30, 2026 | Cash and cash equivalents + Marketable securities, current |
 | Total debt | $3.0M | 3,005,000 | As of Sep 30, 2026 | Convertible senior notes, net + Long-term borrowings, net |
 | Net debt | −$4.6B | -4,604,950,000 | As of Sep 30, 2026 | Total debt - cash and short-term investments |
-| Contracted backlog | $3.6B | 3,572,965,000 | As of Sep 30, 2026 | As reported: revenue under signed contracts that has not been earned yet |
+| Contracted backlog | $3.6B | 3,572,965,000 | As of Sep 30, 2026 | As reported in the filing as "remaining performance obligations": revenue under signed contracts that has not been earned yet |
 | Shares outstanding | 632.0M | 632,020,915 | As of Nov 4, 2026 | As reported on the cover page of the latest report |
 | Share price | $53.46 | 53.46 | As of Dec 30, 2026 | One closing price copied by hand from the cited page |
 | Market value | $33.8B | 33787838115.9 | As of Dec 30, 2026 | Share price x shares outstanding |
@@ -110,9 +110,9 @@ Latest report used: 10-Q for the period ending Sep 27, 2026, filed Oct 22, 2026.
 | Cash from operations | Last full fiscal year | 8,557,000,000 | Jan 1, 2025 to Dec 31, 2025 | 10-K | Jan 29, 2026 | SEC data feed (us-gaap:NetCashProvidedByUsedInOperatingActivities) | [link](https://www.sec.gov/Archives/edgar/data/936468/000162828026004195/lmt-20251231.htm) |
 | Cash from operations | This fiscal year so far | 6,893,000,000 | Jan 1, 2026 to Sep 27, 2026 | 10-Q | Oct 22, 2026 | SEC data feed (us-gaap:NetCashProvidedByUsedInOperatingActivities) | [link](https://www.sec.gov/Archives/edgar/data/936468/000162828026066928/lmt-20260927.htm) |
 | Cash from operations | Same stretch last year | 5,338,000,000 | Jan 1, 2025 to Sep 28, 2025 | 10-Q | Oct 22, 2026 | SEC data feed (us-gaap:NetCashProvidedByUsedInOperatingActivities) | [link](https://www.sec.gov/Archives/edgar/data/936468/000162828026066928/lmt-20260927.htm) |
-| Capital expenditures | Last full fiscal year | 1,649,000,000 | Jan 1, 2025 to Dec 31, 2025 | 10-K | Jan 29, 2026 | SEC data feed (us-gaap:PaymentsToAcquireProductiveAssets) | [link](https://www.sec.gov/Archives/edgar/data/936468/000162828026004195/lmt-20251231.htm) |
-| Capital expenditures | This fiscal year so far | 1,268,000,000 | Jan 1, 2026 to Sep 27, 2026 | 10-Q | Oct 22, 2026 | SEC data feed (us-gaap:PaymentsToAcquireProductiveAssets) | [link](https://www.sec.gov/Archives/edgar/data/936468/000162828026066928/lmt-20260927.htm) |
-| Capital expenditures | Same stretch last year | 1,186,000,000 | Jan 1, 2025 to Sep 28, 2025 | 10-Q | Oct 22, 2026 | SEC data feed (us-gaap:PaymentsToAcquireProductiveAssets) | [link](https://www.sec.gov/Archives/edgar/data/936468/000162828026066928/lmt-20260927.htm) |
+| Purchases of property and equipment | Last full fiscal year | 1,649,000,000 | Jan 1, 2025 to Dec 31, 2025 | 10-K | Jan 29, 2026 | SEC data feed (us-gaap:PaymentsToAcquireProductiveAssets) | [link](https://www.sec.gov/Archives/edgar/data/936468/000162828026004195/lmt-20251231.htm) |
+| Purchases of property and equipment | This fiscal year so far | 1,268,000,000 | Jan 1, 2026 to Sep 27, 2026 | 10-Q | Oct 22, 2026 | SEC data feed (us-gaap:PaymentsToAcquireProductiveAssets) | [link](https://www.sec.gov/Archives/edgar/data/936468/000162828026066928/lmt-20260927.htm) |
+| Purchases of property and equipment | Same stretch last year | 1,186,000,000 | Jan 1, 2025 to Sep 28, 2025 | 10-Q | Oct 22, 2026 | SEC data feed (us-gaap:PaymentsToAcquireProductiveAssets) | [link](https://www.sec.gov/Archives/edgar/data/936468/000162828026066928/lmt-20260927.htm) |
 | Revenue (year-earlier, for growth) | Fiscal year before last | 71,043,000,000 | Jan 1, 2024 to Dec 31, 2024 | 10-K | Jan 29, 2026 | SEC data feed (us-gaap:Revenues) | [link](https://www.sec.gov/Archives/edgar/data/936468/000162828026004195/lmt-20251231.htm) |
 | Revenue (year-earlier, for growth) | Same stretch two years ago | 52,421,000,000 | Jan 1, 2024 to Sep 29, 2024 | 10-Q | Oct 21, 2025 | SEC data feed (us-gaap:Revenues) | [link](https://www.sec.gov/Archives/edgar/data/936468/000162828025045693/lmt-20250928.htm) |
 | Cash and short-term investments | Cash and cash equivalents | 5,960,000,000 | As of Sep 27, 2026 | 10-Q | Oct 22, 2026 | SEC data feed (us-gaap:CashAndCashEquivalentsAtCarryingValue) | [link](https://www.sec.gov/Archives/edgar/data/936468/000162828026066928/lmt-20260927.htm) |
@@ -151,7 +151,7 @@ Latest report used: 10-Q for the period ending Sep 27, 2026, filed Oct 22, 2026.
 | Cash and short-term investments | $6.0B | 5,960,000,000 | As of Sep 27, 2026 | As reported |
 | Total debt | $20.5B | 20,498,000,000 | As of Sep 27, 2026 | Current maturities of long-term debt + Long-term debt, net |
 | Net debt | $14.5B | 14,538,000,000 | As of Sep 27, 2026 | Total debt - cash and short-term investments |
-| Contracted backlog | $292B | 292,000,000,000 | As of Sep 27, 2026 | As reported: revenue under signed contracts that has not been earned yet |
+| Contracted backlog | $292B | 292,000,000,000 | As of Sep 27, 2026 | As reported in the filing as "remaining performance obligations": revenue under signed contracts that has not been earned yet |
 | Shares outstanding | 231.0M | 231,004,640 | As of Oct 19, 2026 | As reported on the cover page of the latest report |
 | Share price | $634.31 | 634.31 | As of Dec 30, 2026 | One closing price copied by hand from the cited page |
 | Market value | $147B | 146528553198.4 | As of Dec 30, 2026 | Share price x shares outstanding |
@@ -184,9 +184,9 @@ Latest report used: 10-Q for the period ending Sep 30, 2026, filed Oct 22, 2026.
 | Cash from operations | Last full fiscal year | 6,785,000,000 | Jan 1, 2025 to Dec 31, 2025 | 424B4 | Jun 12, 2026 | Hand-entered. Where: Statement of Cash Flows Data: Net cash provided by operating activities | [link](https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm) |
 | Cash from operations | This fiscal year so far | 13,097,000,000 | Jan 1, 2026 to Sep 30, 2026 | 10-Q | Oct 22, 2026 | SEC data feed (us-gaap:NetCashProvidedByUsedInOperatingActivities) | [link](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm) |
 | Cash from operations | Same stretch last year | 4,120,000,000 | Jan 1, 2025 to Sep 30, 2025 | 10-Q | Oct 22, 2026 | SEC data feed (us-gaap:NetCashProvidedByUsedInOperatingActivities) | [link](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm) |
-| Capital expenditures | Last full fiscal year | 20,737,000,000 | Jan 1, 2025 to Dec 31, 2025 | 424B4 | Jun 12, 2026 | Hand-entered. Where: Consolidated Statements of Cash Flows: Purchases of property, plant, and equipment | [link](https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm) |
-| Capital expenditures | This fiscal year so far | 48,069,000,000 | Jan 1, 2026 to Sep 30, 2026 | 10-Q | Oct 22, 2026 | SEC data feed (us-gaap:PaymentsToAcquirePropertyPlantAndEquipment) | [link](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm) |
-| Capital expenditures | Same stretch last year | 13,846,000,000 | Jan 1, 2025 to Sep 30, 2025 | 10-Q | Oct 22, 2026 | SEC data feed (us-gaap:PaymentsToAcquirePropertyPlantAndEquipment) | [link](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm) |
+| Purchases of property and equipment | Last full fiscal year | 20,737,000,000 | Jan 1, 2025 to Dec 31, 2025 | 424B4 | Jun 12, 2026 | Hand-entered. Where: Consolidated Statements of Cash Flows: Purchases of property, plant, and equipment | [link](https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm) |
+| Purchases of property and equipment | This fiscal year so far | 48,069,000,000 | Jan 1, 2026 to Sep 30, 2026 | 10-Q | Oct 22, 2026 | SEC data feed (us-gaap:PaymentsToAcquirePropertyPlantAndEquipment) | [link](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm) |
+| Purchases of property and equipment | Same stretch last year | 13,846,000,000 | Jan 1, 2025 to Sep 30, 2025 | 10-Q | Oct 22, 2026 | SEC data feed (us-gaap:PaymentsToAcquirePropertyPlantAndEquipment) | [link](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm) |
 | Cash and short-term investments | Cash and cash equivalents | 51,294,000,000 | As of Sep 30, 2026 | 10-Q | Oct 22, 2026 | SEC data feed (us-gaap:CashAndCashEquivalentsAtCarryingValue) | [link](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm) |
 | Cash and short-term investments | Marketable securities | 38,561,000,000 | As of Sep 30, 2026 | 10-Q | Oct 22, 2026 | SEC data feed (us-gaap:MarketableSecuritiesCurrent) | [link](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm) |
 | Total debt | Debt and finance leases, current | 2,698,000,000 | As of Sep 30, 2026 | 10-Q | Oct 22, 2026 | SEC data feed (us-gaap:LongTermDebtAndCapitalLeaseObligationsCurrent) | [link](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm) |
@@ -223,7 +223,7 @@ Latest report used: 10-Q for the period ending Sep 30, 2026, filed Oct 22, 2026.
 | Cash and short-term investments | $89.9B | 89,855,000,000 | As of Sep 30, 2026 | Cash and cash equivalents + Marketable securities |
 | Total debt | $38.8B | 38,844,000,000 | As of Sep 30, 2026 | Debt and finance leases, current + Debt and finance leases, net of current |
 | Net debt | −$51.0B | -51,011,000,000 | As of Sep 30, 2026 | Total debt - cash and short-term investments |
-| Contracted backlog | $63.0B | 62,959,000,000 | As of Sep 30, 2026 | As reported: revenue under signed contracts that has not been earned yet |
+| Contracted backlog | $63.0B | 62,959,000,000 | As of Sep 30, 2026 | As reported in the filing as "remaining performance obligations": revenue under signed contracts that has not been earned yet |
 | Shares outstanding | 13.58B | 13,581,063,709 | As of Oct 15, 2026 | All share classes added together |
 | Share price | $151.00 | 151 | As of Dec 30, 2026 | One closing price copied by hand from the cited page |
 | Market value | $2.05T | 2,050,740,620,059 | As of Dec 30, 2026 | Share price x shares outstanding |
@@ -250,14 +250,14 @@ Latest report used: 10-Q for the period ending Sep 30, 2026, filed Nov 9, 2026. 
 | Cash from operations | Last full fiscal year | -71,517,000 | Jan 1, 2025 to Dec 31, 2025 | 10-K | Mar 2, 2026 | SEC data feed (us-gaap:NetCashProvidedByUsedInOperatingActivities) | [link](https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm) |
 | Cash from operations | This fiscal year so far | -314,477,000 | Jan 1, 2026 to Sep 30, 2026 | 10-Q | Nov 9, 2026 | SEC data feed (us-gaap:NetCashProvidedByUsedInOperatingActivities) | [link](https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm) |
 | Cash from operations | Same stretch last year | -136,486,000 | Jan 1, 2025 to Sep 30, 2025 | 10-Q | Nov 9, 2026 | SEC data feed (us-gaap:NetCashProvidedByUsedInOperatingActivities) | [link](https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm) |
-| Capital expenditures | Last full fiscal year | 1,064,741,000 | Jan 1, 2025 to Dec 31, 2025 | 10-K | Mar 2, 2026 | SEC data feed (us-gaap:PaymentsToAcquirePropertyPlantAndEquipment) | [link](https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm) |
-| Capital expenditures | This fiscal year so far | 1,154,196,000 | Jan 1, 2026 to Sep 30, 2026 | 10-Q | Nov 9, 2026 | SEC data feed (us-gaap:PaymentsToAcquirePropertyPlantAndEquipment) | [link](https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm) |
-| Capital expenditures | Same stretch last year | 669,045,000 | Jan 1, 2025 to Sep 30, 2025 | 10-Q | Nov 9, 2026 | SEC data feed (us-gaap:PaymentsToAcquirePropertyPlantAndEquipment) | [link](https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm) |
+| Purchases of property and equipment | Last full fiscal year | 1,064,741,000 | Jan 1, 2025 to Dec 31, 2025 | 10-K | Mar 2, 2026 | SEC data feed (us-gaap:PaymentsToAcquirePropertyPlantAndEquipment) | [link](https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm) |
+| Purchases of property and equipment | This fiscal year so far | 1,154,196,000 | Jan 1, 2026 to Sep 30, 2026 | 10-Q | Nov 9, 2026 | SEC data feed (us-gaap:PaymentsToAcquirePropertyPlantAndEquipment) | [link](https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm) |
+| Purchases of property and equipment | Same stretch last year | 669,045,000 | Jan 1, 2025 to Sep 30, 2025 | 10-Q | Nov 9, 2026 | SEC data feed (us-gaap:PaymentsToAcquirePropertyPlantAndEquipment) | [link](https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm) |
 | Total operating costs and expenses | Last full fiscal year | 358,631,000 | Jan 1, 2025 to Dec 31, 2025 | 10-K | Mar 2, 2026 | SEC data feed (us-gaap:OperatingExpenses) | [link](https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm) |
 | Total operating costs and expenses | This fiscal year so far | 704,269,000 | Jan 1, 2026 to Sep 30, 2026 | 10-Q | Nov 9, 2026 | SEC data feed (us-gaap:OperatingExpenses) | [link](https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm) |
 | Total operating costs and expenses | Same stretch last year | 232,049,000 | Jan 1, 2025 to Sep 30, 2025 | 10-Q | Nov 9, 2026 | SEC data feed (us-gaap:OperatingExpenses) | [link](https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm) |
-| Revenue (year-earlier, for growth) | Fiscal year before last | 4,400,000 | Jan 1, 2024 to Dec 31, 2024 | 10-K | Mar 3, 2025 | SEC data feed (us-gaap:Revenues) | [link](https://www.sec.gov/Archives/edgar/data/1780312/000095017025030909/asts-20241231.htm) |
-| Revenue (year-earlier, for growth) | Same stretch two years ago | 2,500,000 | Jan 1, 2024 to Sep 30, 2024 | 10-Q | Nov 14, 2024 | SEC data feed (us-gaap:Revenues) | [link](https://www.sec.gov/Archives/edgar/data/1780312/000095017024127101/asts-20240930.htm) |
+| Revenue (year-earlier, for growth) | Fiscal year before last | 4,418,000 | Jan 1, 2024 to Dec 31, 2024 | 10-K | Mar 2, 2026 | SEC data feed (us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax) | [link](https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm) |
+| Revenue (year-earlier, for growth) | Same stretch two years ago | 2,500,000 | Jan 1, 2024 to Sep 30, 2024 | 10-Q | Nov 10, 2025 | SEC data feed (us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax) | [link](https://www.sec.gov/Archives/edgar/data/1780312/000119312525274391/asts-20250930.htm) |
 | Cash and short-term investments | Cash and cash equivalents | 2,798,911,000 | As of Sep 30, 2026 | 10-Q | Nov 9, 2026 | SEC data feed (us-gaap:CashAndCashEquivalentsAtCarryingValue) | [link](https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm) |
 | Total debt | Current portion of long-term debt | 8,788,000 | As of Sep 30, 2026 | 10-Q | Nov 9, 2026 | SEC data feed (us-gaap:LongTermDebtCurrent) | [link](https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm) |
 | Total debt | Long-term debt, net | 4,083,709,000 | As of Sep 30, 2026 | 10-Q | Nov 9, 2026 | SEC data feed (us-gaap:LongTermDebtNoncurrent) | [link](https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm) |
@@ -271,9 +271,9 @@ Latest report used: 10-Q for the period ending Sep 30, 2026, filed Nov 9, 2026. 
 | Fiscal year ending | Revenue | Form | Source |
 |---|---:|---|---|
 | Dec 31, 2021 | 12,405,000 | 10-K | [link](https://www.sec.gov/Archives/edgar/data/1780312/000095017023011124/asts-20221231.htm) |
-| Dec 31, 2022 | 13,825,000 | 10-K | [link](https://www.sec.gov/Archives/edgar/data/1780312/000095017024039342/asts-20231231.htm) |
-| Dec 31, 2023 | 0 | 10-K | [link](https://www.sec.gov/Archives/edgar/data/1780312/000095017025030909/asts-20241231.htm) |
-| Dec 31, 2024 | 4,400,000 | 10-K | [link](https://www.sec.gov/Archives/edgar/data/1780312/000095017025030909/asts-20241231.htm) |
+| Dec 31, 2022 | 13,825,000 | 10-K | [link](https://www.sec.gov/Archives/edgar/data/1780312/000095017025030909/asts-20241231.htm) |
+| Dec 31, 2023 | 0 | 10-K | [link](https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm) |
+| Dec 31, 2024 | 4,418,000 | 10-K | [link](https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm) |
 | Dec 31, 2025 | 70,918,000 | 10-K | [link](https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm) |
 
 ### Calculated figures (what the site shows)
@@ -281,7 +281,7 @@ Latest report used: 10-Q for the period ending Sep 30, 2026, filed Nov 9, 2026. 
 | Figure | Shown as | Exact value | Period | Formula |
 |---|---:|---:|---|---|
 | Revenue | $143M | 142,880,000 | 12 months to Sep 30, 2026 | Last full fiscal year + this fiscal year so far - the same stretch last year |
-| Revenue growth | 671.8% | 6.7178 | 12 months to Sep 30, 2026 | Revenue for the last 12 months / revenue for the 12 months before - 1 |
+| Revenue growth | 671.0% | 6.7103 | 12 months to Sep 30, 2026 | Revenue for the last 12 months / revenue for the 12 months before - 1 |
 | Cost of revenue | Not available | | | Not reported by the company in a form the SEC data feed carries. |
 | Gross profit | Not available | | | The company does not report a cost-of-revenue line, so gross profit cannot be worked out. |
 | Gross margin | Not available | | | The company does not report a cost-of-revenue line, so gross profit cannot be worked out. |
@@ -331,9 +331,12 @@ Latest report used: 10-Q for the period ending Oct 31, 2026, filed Dec 10, 2026.
 | Cash from operations | Last full fiscal year | 134,362,000 | Feb 1, 2025 to Jan 31, 2026 | 10-K | Mar 23, 2026 | SEC data feed (us-gaap:NetCashProvidedByUsedInOperatingActivities) | [link](https://www.sec.gov/Archives/edgar/data/1836833/000119312526119957/pl-20260131.htm) |
 | Cash from operations | This fiscal year so far | 27,106,000 | Feb 1, 2026 to Oct 31, 2026 | 10-Q | Dec 10, 2026 | SEC data feed (us-gaap:NetCashProvidedByUsedInOperatingActivities) | [link](https://www.sec.gov/Archives/edgar/data/1836833/000119312526493236/pl-20261031.htm) |
 | Cash from operations | Same stretch last year | 113,713,000 | Feb 1, 2025 to Oct 31, 2025 | 10-Q | Dec 10, 2026 | SEC data feed (us-gaap:NetCashProvidedByUsedInOperatingActivities) | [link](https://www.sec.gov/Archives/edgar/data/1836833/000119312526493236/pl-20261031.htm) |
-| Capital expenditures | Last full fiscal year | 76,714,000 | Feb 1, 2025 to Jan 31, 2026 | 10-K | Mar 23, 2026 | SEC data feed (us-gaap:PaymentsToAcquirePropertyPlantAndEquipment) | [link](https://www.sec.gov/Archives/edgar/data/1836833/000119312526119957/pl-20260131.htm) |
-| Capital expenditures | This fiscal year so far | 72,514,000 | Feb 1, 2026 to Oct 31, 2026 | 10-Q | Dec 10, 2026 | SEC data feed (us-gaap:PaymentsToAcquirePropertyPlantAndEquipment) | [link](https://www.sec.gov/Archives/edgar/data/1836833/000119312526493236/pl-20261031.htm) |
-| Capital expenditures | Same stretch last year | 55,114,000 | Feb 1, 2025 to Oct 31, 2025 | 10-Q | Dec 10, 2026 | SEC data feed (us-gaap:PaymentsToAcquirePropertyPlantAndEquipment) | [link](https://www.sec.gov/Archives/edgar/data/1836833/000119312526493236/pl-20261031.htm) |
+| Purchases of property and equipment | Last full fiscal year | 76,714,000 | Feb 1, 2025 to Jan 31, 2026 | 10-K | Mar 23, 2026 | SEC data feed (us-gaap:PaymentsToAcquirePropertyPlantAndEquipment) | [link](https://www.sec.gov/Archives/edgar/data/1836833/000119312526119957/pl-20260131.htm) |
+| Purchases of property and equipment | This fiscal year so far | 72,514,000 | Feb 1, 2026 to Oct 31, 2026 | 10-Q | Dec 10, 2026 | SEC data feed (us-gaap:PaymentsToAcquirePropertyPlantAndEquipment) | [link](https://www.sec.gov/Archives/edgar/data/1836833/000119312526493236/pl-20261031.htm) |
+| Purchases of property and equipment | Same stretch last year | 55,114,000 | Feb 1, 2025 to Oct 31, 2025 | 10-Q | Dec 10, 2026 | SEC data feed (us-gaap:PaymentsToAcquirePropertyPlantAndEquipment) | [link](https://www.sec.gov/Archives/edgar/data/1836833/000119312526493236/pl-20261031.htm) |
+| Capitalized software | Last full fiscal year | 4,783,000 | Feb 1, 2025 to Jan 31, 2026 | 10-K | Mar 23, 2026 | SEC data feed (us-gaap:PaymentsForSoftware) | [link](https://www.sec.gov/Archives/edgar/data/1836833/000119312526119957/pl-20260131.htm) |
+| Capitalized software | This fiscal year so far | 5,347,000 | Feb 1, 2026 to Oct 31, 2026 | 10-Q | Dec 10, 2026 | SEC data feed (us-gaap:PaymentsForSoftware) | [link](https://www.sec.gov/Archives/edgar/data/1836833/000119312526493236/pl-20261031.htm) |
+| Capitalized software | Same stretch last year | 3,398,000 | Feb 1, 2025 to Oct 31, 2025 | 10-Q | Dec 10, 2026 | SEC data feed (us-gaap:PaymentsForSoftware) | [link](https://www.sec.gov/Archives/edgar/data/1836833/000119312526493236/pl-20261031.htm) |
 | Revenue (year-earlier, for growth) | Fiscal year before last | 244,352,000 | Feb 1, 2024 to Jan 31, 2025 | 10-K | Mar 23, 2026 | SEC data feed (us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax) | [link](https://www.sec.gov/Archives/edgar/data/1836833/000119312526119957/pl-20260131.htm) |
 | Revenue (year-earlier, for growth) | Same stretch two years ago | 182,798,000 | Feb 1, 2024 to Oct 31, 2024 | 10-Q | Dec 10, 2025 | SEC data feed (us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax) | [link](https://www.sec.gov/Archives/edgar/data/1836833/000119312525314295/pl-20251031.htm) |
 | Cash and short-term investments | Cash and cash equivalents | 224,197,000 | As of Oct 31, 2026 | 10-Q | Dec 10, 2026 | SEC data feed (us-gaap:CashAndCashEquivalentsAtCarryingValue) | [link](https://www.sec.gov/Archives/edgar/data/1836833/000119312526493236/pl-20261031.htm) |
@@ -367,13 +370,13 @@ Latest report used: 10-Q for the period ending Oct 31, 2026, filed Dec 10, 2026.
 | Operating margin | −26.4% | -0.2636 | 12 months to Oct 31, 2026 | Operating income / revenue |
 | Net income | −$318M | -317,507,000 | 12 months to Oct 31, 2026 | Last full fiscal year + this fiscal year so far - the same stretch last year |
 | Cash from operations | $47.8M | 47,755,000 | 12 months to Oct 31, 2026 | Last full fiscal year + this fiscal year so far - the same stretch last year |
-| Capital expenditures | $94.1M | 94,114,000 | 12 months to Oct 31, 2026 | Last full fiscal year + this fiscal year so far - the same stretch last year |
-| Free cash flow | −$46.4M | -46,359,000 | 12 months to Oct 31, 2026 | Cash from operations - capital expenditures |
-| Free cash flow margin | −11.5% | -0.1147 | 12 months to Oct 31, 2026 | Free cash flow / revenue |
+| Capital expenditures | $101M | 100,846,000 | 12 months to Oct 31, 2026 | Purchases of property and equipment + capitalized software, each for the last 12 months |
+| Free cash flow | −$53.1M | -53,091,000 | 12 months to Oct 31, 2026 | Cash from operations - capital expenditures |
+| Free cash flow margin | −13.1% | -0.1314 | 12 months to Oct 31, 2026 | Free cash flow / revenue |
 | Cash and short-term investments | $785M | 784,600,000 | As of Oct 31, 2026 | Cash and cash equivalents + Short-term investments |
 | Total debt | $449M | 448,944,000 | As of Oct 31, 2026 | As reported |
 | Net debt | −$336M | -335,656,000 | As of Oct 31, 2026 | Total debt - cash and short-term investments |
-| Contracted backlog | $715M | 715,400,000 | As of Oct 31, 2026 | As reported: revenue under signed contracts that has not been earned yet |
+| Contracted backlog | $715M | 715,400,000 | As of Oct 31, 2026 | As reported in the filing as "remaining performance obligations": revenue under signed contracts that has not been earned yet |
 | Shares outstanding | 367.1M | 367,103,909 | As of Dec 7, 2026 | All share classes added together |
 | Share price | $11.64 | 11.64 | As of Dec 30, 2026 | One closing price copied by hand from the cited page |
 | Market value | $4.3B | 4273089500.76 | As of Dec 30, 2026 | Share price x shares outstanding |

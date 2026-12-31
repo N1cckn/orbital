@@ -30,6 +30,8 @@ For each one: what the site can back up (facts you can point to), and the part o
 
 **Facts.** Correct, and the page says so at the top. The deal closed on December 17, 2026 ($27.00 in cash plus 0.4 Rocket Lab shares per Iridium share, per the 8-K). The latest quarterly report covers the period to September 30, 2026, before the deal. So the cash, debt, share count and revenue on the page do not include Iridium. The site shows only what has been filed; it does not estimate the combined company.
 
+There is a second, smaller issue, also stated on the page. The share count is the 632.0 million common shares on the report's cover. That leaves out 7.5 million shares pledged under forward sale contracts and 41.0 million preferred shares that the report treats as common stock for earnings per share. So the $33.8 billion market value is on the low side. Every figure affected is marked "Before the Iridium deal" wherever it appears.
+
 **Your part.** What do you expect to change when the annual report comes out? (Less cash, more debt, more shares, more revenue.) Which way does that move EV to sales?
 
 ## 6. "SpaceX is growing 97%? Really?"
@@ -40,7 +42,7 @@ For each one: what the site can back up (facts you can point to), and the part o
 
 ## 7. "How do I know your numbers are right?"
 
-**Facts.** Four automated tests run on every change and before every data update. One recalculates every ratio from the raw stored inputs with separate code and compares it with what the page shows. One fails if any figure lacks a form type, period, filing date or link. One fails if a listed upcoming event is in the past. One fails if a random number generator appears anywhere in the code. Every figure links to its filing, and `docs/FIGURES.md` lists all of them.
+**Facts.** Before the handover, every stored figure was checked against the financial statements in the filings by a separate review. It found one wrong number (AST SpaceMobile's 2024 revenue was stored as a rounded $4.4 million when the income statement says $4.418 million), which was fixed along with its cause, and a test was added so it cannot come back. Four kinds of automated test run on every change and before every data update. One recalculates every ratio from the raw stored inputs with separate code and compares it with what the page shows. One fails if any figure lacks a form type, period, filing date or link. One fails if a listed upcoming event is in the past. One fails if a random number generator appears anywhere in the code. Every figure links to its filing, and `docs/FIGURES.md` lists all of them.
 
 **Your part.** Pick three figures, open the filings and check them yourself before the interview, so you can say you did.
 

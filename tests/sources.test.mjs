@@ -54,6 +54,17 @@ for (const t of tickers) {
     }
   });
 
+  test(`${t}: each 12-month figure is built from one reporting tag, not a mix`, () => {
+    // A company can tag the same line under two names with different values (a rounded figure in
+    // the text and the exact one in the statement). Mixing them would give a wrong total.
+    const fund = fundamentals(t);
+    for (const [key, line] of Object.entries(fund.flow)) {
+      const facts = [line.ttm_inputs, line.prior_ttm_inputs].flatMap((g) => Object.values(g ?? {})).filter((f) => f.entry === 'sec-xbrl');
+      const tags = new Set(facts.map((f) => f.concept));
+      assert.ok(tags.size <= 1, `${t} ${key} mixes tags: ${[...tags].join(', ')}`);
+    }
+  });
+
   test(`${t}: income and cash-flow lines all cover the same period as revenue`, () => {
     const fund = fundamentals(t);
     const end = (line) => (line.ttm_inputs.ytd ?? line.ttm_inputs.annual).end;

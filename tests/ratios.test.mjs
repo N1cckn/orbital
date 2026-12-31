@@ -33,7 +33,8 @@ for (const t of tickers) {
     : fund.flow.total_operating_costs ? revenue - ttm(fund.flow.total_operating_costs) : null;
   const netIncome = ttm(fund.flow.net_income);
   const ocf = ttm(fund.flow.operating_cash_flow);
-  const capex = ttm(fund.flow.capex);
+  const capexPpe = ttm(fund.flow.capex);
+  const capex = capexPpe != null && fund.flow.capex_software ? capexPpe + ttm(fund.flow.capex_software) : capexPpe;
   const fcf = ocf != null && capex != null ? ocf - capex : null;
   const cash = sum(fund.balance.cash.components);
   const debt = sum(fund.balance.debt.components);

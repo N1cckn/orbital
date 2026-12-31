@@ -29,6 +29,9 @@ const DEFAULT_FLOW_CONCEPTS = {
   operating_cash_flow: ['NetCashProvidedByUsedInOperatingActivities'],
   capex: ['PaymentsToAcquirePropertyPlantAndEquipment'],
 };
+// Some companies report capitalized software on its own line, outside "purchases of property and
+// equipment". For those, companies.json lists that tag under sec.capex_software and js/calc.js
+// adds the two lines together to get capital expenditures.
 // A few companies do not tag an "operating income" line. For those, companies.json lists the tag
 // for total operating costs under sec.total_operating_costs, and js/calc.js works out operating
 // income as revenue minus total operating costs.
@@ -40,7 +43,8 @@ const FLOW_LABELS = {
   operating_income: 'Operating income',
   net_income: 'Net income',
   operating_cash_flow: 'Cash from operations',
-  capex: 'Capital expenditures',
+  capex: 'Purchases of property and equipment',
+  capex_software: 'Capitalized software',
 };
 const BACKLOG_CONCEPT = 'RevenueRemainingPerformanceObligation';
 
@@ -72,15 +76,23 @@ function toFact(entry, concept, cik, docs) {
 
 /** All USD entries for the given tags, one per reporting period. */
 function pool(usGaap, concepts, cik, docs, manual = []) {
+  // Companies sometimes tag the same line under more than one name (for example a rounded figure
+  // quoted in the text and the exact figure in the income statement). Use the tag the company
+  // uses in its most recent report first; the order in the list only breaks ties.
+  const lastUsed = (concept) => (usGaap[concept]?.units?.USD ?? [])
+    .filter((e) => isReport(e.form)).reduce((latest, e) => (e.end > latest ? e.end : latest), '');
+  const ranked = concepts
+    .map((concept, listed) => ({ concept, listed, last: lastUsed(concept) }))
+    .sort((a, b) => (a.last === b.last ? a.listed - b.listed : a.last < b.last ? 1 : -1));
   const byPeriod = new Map();
-  concepts.forEach((concept, rank) => {
+  ranked.forEach(({ concept }, rank) => {
     const entries = usGaap[concept]?.units?.USD ?? [];
     for (const e of entries) {
       const key = `${e.start ?? ''}|${e.end}`;
       const cur = byPeriod.get(key);
-      // Prefer the first-listed tag. Within a tag prefer annual and quarterly reports over other
-      // forms (proxy statements repeat some figures), then the most recently filed value,
-      // because a later filing carries any restatement of an earlier period.
+      // Within a tag prefer annual and quarterly reports over other forms (proxy statements
+      // repeat some figures), then the most recently filed value, because a later filing
+      // carries any restatement of an earlier period.
       const better = !cur || rank < cur.rank
         || (rank === cur.rank && (isReport(e.form) > isReport(cur.e.form)
           || (isReport(e.form) === isReport(cur.e.form) && e.filed > cur.e.filed)));
@@ -206,6 +218,7 @@ async function buildCompany(company) {
 
   const wanted = { ...DEFAULT_FLOW_CONCEPTS };
   if (company.sec?.total_operating_costs) wanted.total_operating_costs = company.sec.total_operating_costs;
+  if (company.sec?.capex_software) wanted.capex_software = company.sec.capex_software;
   const flow = {};
   for (const [metric, defaults] of Object.entries(wanted)) {
     const concepts = company.sec?.[metric] ?? defaults;

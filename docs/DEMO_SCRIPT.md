@@ -26,7 +26,7 @@ Point at the globe.
 
 Point at the three numbers.
 
-"It trades at about 33 times sales. It's growing 59%. And it loses about 28 cents on every dollar of revenue."
+"It trades at about 33 times sales, and the page flags that this is from before the Iridium deal. It's growing 59%. And it loses about 28 cents on every dollar of revenue."
 
 Scroll to the model. **Click "Bear case", then "Bull case", then back to "Base case".**
 

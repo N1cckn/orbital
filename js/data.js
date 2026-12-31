@@ -35,7 +35,13 @@ async function build() {
       getJson(`data/fundamentals/${company.ticker}.json`, { optional: true }),
       getJson(`data/prices/${company.ticker}.json`, { optional: true }),
     ]);
-    return { company, fund, prices, analysis: fund ? analyze(fund, prices) : null };
+    const analysis = fund ? analyze(fund, prices) : null;
+    // A company can flag figures that an event has overtaken (see "caveat" in data/companies.json).
+    // The label is shown next to each flagged figure wherever it appears.
+    if (analysis && company.caveat) {
+      for (const key of company.caveat.metrics) if (analysis.metrics[key]?.value != null) analysis.metrics[key].caveat = company.caveat.label;
+    }
+    return { company, fund, prices, analysis };
   }));
   const byTicker = Object.fromEntries(companies.map((c) => [c.company.ticker, c]));
 

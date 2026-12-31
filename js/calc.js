@@ -6,6 +6,7 @@
 //
 // Plain-English definitions (also shown on the site):
 //   Last 12 months      = last full fiscal year + this year so far - the same stretch last year
+//   Capital expenditures = purchases of property and equipment (+ capitalized software if separate)
 //   Free cash flow      = cash from operations - capital expenditures
 //   Market value        = share price x shares outstanding (all share classes)
 //   Net debt            = total debt - cash and short-term investments (negative means net cash)
@@ -197,7 +198,21 @@ export function analyze(fund, prices) {
   const costOfRevenue = flowMetric(fund, 'cost_of_revenue', 'Cost of revenue');
   const netIncome = flowMetric(fund, 'net_income', 'Net income');
   const operatingCashFlow = flowMetric(fund, 'operating_cash_flow', 'Cash from operations');
-  const capex = flowMetric(fund, 'capex', 'Capital expenditures');
+  // Capital expenditures: purchases of property and equipment, plus capitalized software when
+  // the company reports that on a separate line.
+  let capex = flowMetric(fund, 'capex', 'Capital expenditures');
+  if (capex.value != null && fund.flow?.capex_software?.ttm_inputs) {
+    const software = flowMetric(fund, 'capex_software', 'Capitalized software');
+    capex = {
+      ...capex,
+      value: capex.value + software.value,
+      inputs: [
+        ...capex.inputs.map((f) => ({ ...f, role: `Property and equipment: ${f.role.toLowerCase()}` })),
+        ...software.inputs.map((f) => ({ ...f, role: `Capitalized software: ${f.role.toLowerCase()}` })),
+      ],
+      formula: 'Purchases of property and equipment + capitalized software, each for the last 12 months',
+    };
+  }
 
   // Gross profit: use the company's own line when it reports one, otherwise revenue - cost of revenue.
   let grossProfit = flowMetric(fund, 'gross_profit', 'Gross profit');
@@ -224,7 +239,7 @@ export function analyze(fund, prices) {
   const debt = sumComponents('debt', 'Total debt', fund.balance?.debt);
   const netDebt = difference('net_debt', 'Net debt', debt, cash, 'Total debt - cash and short-term investments');
   const backlog = fund.balance?.backlog
-    ? { key: 'backlog', label: 'Contracted backlog', kind: 'usd', value: fund.balance.backlog.val, period: { type: 'instant', end: fund.balance.backlog.end }, inputs: [{ role: 'Remaining performance obligations', ...fund.balance.backlog }], formula: 'As reported: revenue under signed contracts that has not been earned yet' }
+    ? { key: 'backlog', label: 'Contracted backlog', kind: 'usd', value: fund.balance.backlog.val, period: { type: 'instant', end: fund.balance.backlog.end }, inputs: [{ role: 'Remaining performance obligations', ...fund.balance.backlog }], formula: 'As reported in the filing as "remaining performance obligations": revenue under signed contracts that has not been earned yet' }
     : unavailable('backlog', 'Contracted backlog', 'usd', 'The company does not report this figure in the SEC data feed.');
   const shares = sharesOutstanding(fund);
 

@@ -39,9 +39,9 @@ export async function renderAbout(root) {
         <p>Ratios are never typed in. The site stores only the reported inputs and calculates everything else from them in the reader's browser.</p>
         <ul class="plain">
           <li><strong>${term('ttm', 'Last 12 months')}:</strong> last full fiscal year, plus this year so far, minus the same stretch last year. This puts every company on a full year even though their financial years end on different dates.</li>
-          <li><strong>${term('free_cash_flow')}:</strong> cash from operations minus capital expenditures.</li>
-          <li><strong>${term('market_cap')}:</strong> share price times all shares outstanding, counting every share class.</li>
-          <li><strong>${term('enterprise_value')}:</strong> market value plus debt, minus cash and short-term investments.</li>
+          <li><strong>${term('free_cash_flow')}:</strong> cash from operations minus ${term('capex', 'capital expenditures')}. Capital expenditures here means purchases of property and equipment, plus capitalized software where a company reports that separately. It leaves out money spent buying other companies, radio spectrum and other rights, which matters most for AST SpaceMobile and SpaceX.</li>
+          <li><strong>${term('market_cap')}:</strong> share price times the common shares on the cover page of the latest report, counting every class of common stock. Preferred shares, options and convertible notes are not counted.</li>
+          <li><strong>${term('enterprise_value')}:</strong> market value plus debt, minus cash and short-term investments. Debt is the borrowings and convertible notes on the balance sheet. Cash that is restricted and investments that mature in more than a year are not counted. Each company's exact lines are listed in its full financials.</li>
           <li><strong>${term('price_to_earnings')}:</strong> shown only when the company made a profit over the last 12 months.</li>
           <li><strong>Anything that cannot be calculated</strong> from real, stored inputs is shown as "Not available" with the reason. Nothing is estimated or filled in.</li>
         </ul>

@@ -3,7 +3,7 @@
   "cik": "0001780312",
   "entity_name": "AST SpaceMobile, Inc.",
   "source": "SEC EDGAR (XBRL company facts and filing documents)",
-  "fetched_at": "2026-12-31T10:17:24.710Z",
+  "fetched_at": "2026-12-31T11:06:06.565Z",
   "latest_report": {
     "form": "10-Q",
     "filed": "2026-11-09",
@@ -51,14 +51,14 @@
       },
       "prior_ttm_inputs": {
         "annual": {
-          "val": 4400000,
+          "val": 4418000,
           "start": "2024-01-01",
           "end": "2024-12-31",
           "form": "10-K",
-          "filed": "2025-03-03",
-          "accn": "0000950170-25-030909",
-          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000095017025030909/asts-20241231.htm",
-          "concept": "us-gaap:Revenues",
+          "filed": "2026-03-02",
+          "accn": "0001780312-26-000006",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm",
+          "concept": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
           "entry": "sec-xbrl"
         },
         "ytd": {
@@ -77,10 +77,10 @@
           "start": "2024-01-01",
           "end": "2024-09-30",
           "form": "10-Q",
-          "filed": "2024-11-14",
-          "accn": "0000950170-24-127101",
-          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000095017024127101/asts-20240930.htm",
-          "concept": "us-gaap:Revenues",
+          "filed": "2025-11-10",
+          "accn": "0001193125-25-274391",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312525274391/asts-20250930.htm",
+          "concept": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
           "entry": "sec-xbrl"
         }
       },
@@ -117,7 +117,7 @@
           "filed": "2023-03-31",
           "accn": "0000950170-23-011124",
           "url": "https://www.sec.gov/Archives/edgar/data/1780312/000095017023011124/asts-20221231.htm",
-          "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "concept": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
           "entry": "sec-xbrl"
         },
         {
@@ -125,10 +125,10 @@
           "start": "2022-01-01",
           "end": "2022-12-31",
           "form": "10-K",
-          "filed": "2024-04-01",
-          "accn": "0000950170-24-039342",
-          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000095017024039342/asts-20231231.htm",
-          "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "filed": "2025-03-03",
+          "accn": "0000950170-25-030909",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000095017025030909/asts-20241231.htm",
+          "concept": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
           "entry": "sec-xbrl"
         },
         {
@@ -136,21 +136,21 @@
           "start": "2023-01-01",
           "end": "2023-12-31",
           "form": "10-K",
-          "filed": "2025-03-03",
-          "accn": "0000950170-25-030909",
-          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000095017025030909/asts-20241231.htm",
-          "concept": "us-gaap:Revenues",
+          "filed": "2026-03-02",
+          "accn": "0001780312-26-000006",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm",
+          "concept": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
           "entry": "sec-xbrl"
         },
         {
-          "val": 4400000,
+          "val": 4418000,
           "start": "2024-01-01",
           "end": "2024-12-31",
           "form": "10-K",
-          "filed": "2025-03-03",
-          "accn": "0000950170-25-030909",
-          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000095017025030909/asts-20241231.htm",
-          "concept": "us-gaap:Revenues",
+          "filed": "2026-03-02",
+          "accn": "0001780312-26-000006",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm",
+          "concept": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
           "entry": "sec-xbrl"
         },
         {
@@ -475,7 +475,7 @@
       ]
     },
     "capex": {
-      "label": "Capital expenditures",
+      "label": "Purchases of property and equipment",
       "ttm_inputs": {
         "annual": {
           "val": 1064741000,

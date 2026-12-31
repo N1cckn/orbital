@@ -301,6 +301,10 @@ select { padding: 9px 34px 9px 12px; border: 1px solid var(--ink); border-radius
   .cmp-fill, .chart .bar path { forced-color-adjust: none; }
 }
 
+.caveat { display: block; font-size: 0.75rem; font-weight: 500; line-height: 1.3; letter-spacing: 0; color: var(--ink-2); margin-top: 2px; white-space: normal; }
+.caveat::before { content: "\26A0\FE0E  "; }
+.key-value .caveat { font-size: 0.85rem; margin-top: 4px; }
+
 /* ---- Alternative look ("Direction B: Blueprint"), kept so it is easy to switch.
    Add ?direction=b to the address to see it. To make it the default, set data-direction="b" on <html>. */
 html[data-direction="b"] {
