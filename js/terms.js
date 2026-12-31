@@ -1,0 +1,40 @@
+// Plain-English explanations of every finance term on the site.
+// Shown when a reader hovers over, focuses or taps a term.
+
+export const TERMS = {
+  revenue: { name: 'Revenue', text: 'The money a company brought in from selling its products and services, before any costs.' },
+  revenue_growth: { name: 'Revenue growth', text: 'How much bigger revenue is than in the same period a year earlier, as a percentage.' },
+  ttm: { name: 'Last 12 months', text: 'The four most recent quarters added together, so every company is measured over a full year even when their financial years end on different dates.' },
+  gross_profit: { name: 'Gross profit', text: 'Revenue minus the direct cost of making what was sold.' },
+  gross_margin: { name: 'Gross margin', text: 'The share of each dollar of revenue left after the direct cost of making what was sold.' },
+  operating_income: { name: 'Operating income', text: 'Profit from the day-to-day business: revenue minus all operating costs, before interest and taxes.' },
+  operating_margin: { name: 'Operating margin', text: 'Operating income as a share of revenue. A negative number means the business spends more than it earns.' },
+  net_income: { name: 'Net income', text: 'The bottom line: profit left for shareholders after every cost, interest and taxes.' },
+  operating_cash_flow: { name: 'Cash from operations', text: 'The actual cash the business produced or used in its day-to-day operations.' },
+  capex: { name: 'Capital expenditures', text: 'Cash spent on long-lasting things such as factories, rockets, satellites and equipment.' },
+  free_cash_flow: { name: 'Free cash flow', text: 'Cash from operations minus capital expenditures: the cash left over after running and investing in the business.' },
+  fcf_margin: { name: 'Free cash flow margin', text: 'Free cash flow as a share of revenue. A negative number means the company is using up cash.' },
+  cash: { name: 'Cash and short-term investments', text: 'Money the company holds that it could spend soon.' },
+  debt: { name: 'Total debt', text: 'Money the company has borrowed and must pay back.' },
+  net_debt: { name: 'Net debt', text: 'Total debt minus cash. A negative number means the company holds more cash than it owes.' },
+  backlog: { name: 'Contracted backlog', text: 'Revenue from signed contracts that the company has not earned yet.' },
+  shares: { name: 'Shares outstanding', text: 'The total number of shares that exist, counting every class of share.' },
+  price: { name: 'Share price', text: 'What one share last sold for at the close of the trading day shown.' },
+  market_cap: { name: 'Market value', text: 'What the stock market says the whole company is worth: the share price times the number of shares. Also called market capitalization.' },
+  enterprise_value: { name: 'Enterprise value', text: 'The price of the whole business: market value plus debt, minus cash. It is what a buyer would effectively pay.' },
+  price_to_sales: { name: 'Price to sales', text: 'Market value divided by a year of revenue: how many dollars investors pay for each dollar of sales.' },
+  ev_to_sales: { name: 'EV to sales', text: 'Enterprise value divided by a year of revenue: how many dollars the whole business costs for each dollar of sales.' },
+  price_to_earnings: { name: 'Price to earnings', text: 'Market value divided by a year of net income: how many years of today\'s profit the price equals. It only exists for profitable companies.' },
+  return_1y: { name: 'One-year price change', text: 'How much the share price has risen or fallen over the last 12 months.' },
+  multiple: { name: 'Sales multiple', text: 'How many times its yearly revenue a company is valued at. A multiple of 5 means $5 of value for every $1 of sales.' },
+  discount_rate: { name: 'Discount rate', text: 'The yearly return an investor wants for waiting and taking risk. Money due in five years is worth less than money today, and this rate says how much less.' },
+  implied_growth: { name: 'Growth the price assumes', text: 'The yearly revenue growth this model needs for five years to make the shares worth exactly today\'s price.' },
+  bear_case: { name: 'Bear case', text: 'A cautious set of assumptions: what the shares might be worth if things go worse than expected.' },
+  base_case: { name: 'Base case', text: 'A middle set of assumptions.' },
+  bull_case: { name: 'Bull case', text: 'An optimistic set of assumptions: what the shares might be worth if things go well.' },
+  form_10k: { name: 'Form 10-K', text: 'The audited annual report every US-listed company files with the SEC.' },
+  form_10q: { name: 'Form 10-Q', text: 'The quarterly report every US-listed company files with the SEC.' },
+  lockup: { name: 'Lock-up', text: 'A period after an IPO when insiders are not allowed to sell their shares.' },
+};
+
+export const termName = (key) => TERMS[key]?.name ?? key;

@@ -30,5 +30,13 @@
       "ok": true,
       "error": null
     }
+  },
+  "satellites": {
+    "celestrak": {
+      "last_attempt": "2026-12-31T10:32:04.638Z",
+      "last_success": "2026-12-31T10:32:04.638Z",
+      "ok": true,
+      "error": null
+    }
   }
 }

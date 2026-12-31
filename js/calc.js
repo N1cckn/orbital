@@ -335,7 +335,7 @@ export function defaultCases({ recentGrowth, evToSales, matureMultiple }) {
   const out = {};
   for (const name of ['bear', 'base', 'bull']) {
     const growth = Math.max(0, Math.min(recentGrowth * CASE_RULE.growthShare[name], CASE_RULE.growthCap[name]));
-    out[name] = { growth: round(growth, 3), multiple: round(multiples[name], 1), discount: CASE_RULE.discount };
+    out[name] = { growth: round(growth, 2), multiple: round(multiples[name], 1), discount: CASE_RULE.discount }; // whole percents and tenths, so the sliders can show them exactly
   }
   return out;
 }

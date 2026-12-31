@@ -1,8 +1,8 @@
 // CHECK 4: no random number generator may be used for any financial figure.
 //
-// Scans every file the site ships and every data script. Random numbers are forbidden everywhere
-// except one file, js/sky.js, which scatters background stars on the globe and is not allowed to
-// read any financial data. Also fails if the old simulation code or price proxy ever comes back.
+// Scans every file the site ships and every data script. Random numbers are forbidden everywhere,
+// with no exceptions: even the background stars on the globe are placed by a fixed pattern.
+// Also fails if the old price proxy ever comes back.
 
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -10,6 +10,7 @@ import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { ROOT, walk, exists } from './helpers.mjs';
 
+// The background stars are decoration. They may not read data, and (like everything else) may not use a random source.
 const DECORATION_ONLY = ['js/sky.js'];
 
 const shipped = [
@@ -35,7 +36,7 @@ test('the scan actually covers the site', () => {
 for (const file of shipped) {
   test(`no random numbers or simulated data in ${file}`, () => {
     const text = readFileSync(path.join(ROOT, file), 'utf8');
-    const checks = DECORATION_ONLY.includes(file) ? OLD_SOURCES : [...RANDOM, ...OLD_SOURCES];
+    const checks = [...RANDOM, ...OLD_SOURCES];
     for (const [pattern, name] of checks) {
       const line = text.split('\n').findIndex((l) => pattern.test(l));
       assert.equal(line, -1, `${file}:${line + 1} uses ${name}`);

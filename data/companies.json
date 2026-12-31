@@ -1,5 +1,5 @@
 {
-  "_readme": "The list of companies the site covers. To add a company: add an entry here (ticker, name, SEC CIK number and the names of its cash and debt lines), then run `node scripts/fetch-fundamentals.mjs`. Every 'facts' line under 'about' needs a source link.",
+  "_readme": "The list of companies the site covers. To add a company: add an entry here (ticker, name, SEC CIK number and the names of its cash and debt lines), then run `node scripts/fetch-fundamentals.mjs`. Every summary, notice and risk under 'about' must have a source link (a test enforces this). 'globe' says which satellites stand for the company on the globe (CelesTrak queries). 'color' is one of the five checked chart colors in css/site.css.",
   "companies": [
     {
       "ticker": "RKLB",
@@ -8,14 +8,60 @@
       "exchange": "Nasdaq",
       "cik": "0001819994",
       "fiscal_year_end": "December 31",
+      "color": "amber",
+      "question": "Is Rocket Lab worth its price?",
+      "about": {
+        "summary": "Rocket Lab launches satellites on its Electron rocket, builds spacecraft and parts, and since December 2026 owns the Iridium satellite network.",
+        "summary_source_name": "Rocket Lab annual report (Form 10-K) for 2025",
+        "summary_source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm",
+        "notices": [
+          {
+            "text": "Rocket Lab bought Iridium on December 17, 2026, paying $27.00 in cash plus 0.4 Rocket Lab shares for each Iridium share. The figures on this page come from filings made before the deal closed. They do not include the cash paid, the new shares issued, or Iridium's revenue and debt.",
+            "source_name": "Rocket Lab Form 8-K, December 17, 2026",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/g086077_8k.htm",
+            "compare": true
+          }
+        ],
+        "risks": [
+          {
+            "text": "Neutron, its larger rocket, has not flown yet. The company aims for a first launch in 2027 and has not given a month.",
+            "source_name": "Rocket Lab press release, December 27, 2026",
+            "source_url": "https://rocketlabcorp.com/updates/mission-success-rocket-lab-closes-out-record-breaking-2026-with-105th-electron-launch-and-nbsp/"
+          },
+          {
+            "text": "Its top five customers made up about 49% of 2025 revenue.",
+            "source_name": "Rocket Lab annual report (Form 10-K) for 2025, Risk Factors",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm"
+          }
+        ]
+      },
+      "globe": {
+        "label": "Iridium network",
+        "queries": [
+          "GROUP=iridium-NEXT"
+        ],
+        "relation": "Owned by Rocket Lab since it bought Iridium in December 2026."
+      },
       "sec": {
         "cash": [
-          { "concept": "CashAndCashEquivalentsAtCarryingValue", "label": "Cash and cash equivalents" },
-          { "concept": "MarketableSecuritiesCurrent", "label": "Marketable securities, current" }
+          {
+            "concept": "CashAndCashEquivalentsAtCarryingValue",
+            "label": "Cash and cash equivalents"
+          },
+          {
+            "concept": "MarketableSecuritiesCurrent",
+            "label": "Marketable securities, current"
+          }
         ],
         "debt": [
-          { "concept": "LongTermDebt", "label": "Convertible senior notes, net" },
-          { "concept": "LongTermDebtNoncurrent", "label": "Long-term borrowings, net" }
+          {
+            "concept": "LongTermDebt",
+            "label": "Convertible senior notes, net"
+          },
+          {
+            "concept": "LongTermDebtNoncurrent",
+            "label": "Long-term borrowings, net"
+          }
         ]
       }
     },
@@ -26,15 +72,62 @@
       "exchange": "NYSE",
       "cik": "0000936468",
       "fiscal_year_end": "December 31",
+      "color": "olive",
+      "question": "Is Lockheed Martin worth its price?",
+      "key_metrics": [
+        "price_to_earnings",
+        "revenue_growth",
+        "fcf_margin"
+      ],
+      "model_note": "This model values a company on its sales alone. It ignores dividends and share buybacks, which are a large part of what Lockheed shareholders receive, so it will tend to undervalue Lockheed.",
+      "about": {
+        "summary": "Lockheed Martin builds fighter jets, missiles, helicopters and satellites, and got 72% of its 2025 sales from the US government.",
+        "summary_source_name": "Lockheed Martin annual report (Form 10-K) for 2025",
+        "summary_source_url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026004195/lmt-20251231.htm",
+        "notices": [],
+        "risks": [
+          {
+            "text": "72% of 2025 sales came from the US government, so the budget in Washington drives the business.",
+            "source_name": "Lockheed Martin annual report (Form 10-K) for 2025, Business",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026004195/lmt-20251231.htm"
+          },
+          {
+            "text": "One program, the F-35 fighter, was about 27% of 2025 sales.",
+            "source_name": "Lockheed Martin annual report (Form 10-K) for 2025",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026004195/lmt-20251231.htm"
+          }
+        ]
+      },
+      "globe": {
+        "label": "GPS III satellites",
+        "queries": [
+          "GROUP=gps-ops"
+        ],
+        "include": "BIII-",
+        "relation": "Built by Lockheed Martin. Owned and operated by the US Space Force, not by Lockheed.",
+        "relation_source_name": "Aerospace America, December 21, 2026",
+        "relation_source_url": "https://aerospaceamerica.aiaa.org/first-next-generation-gps-satellite-on-track-for-mid-2027-delivery-lockheed-martin-says/"
+      },
       "sec": {
         "cash": [
-          { "concept": "CashAndCashEquivalentsAtCarryingValue", "label": "Cash and cash equivalents" }
+          {
+            "concept": "CashAndCashEquivalentsAtCarryingValue",
+            "label": "Cash and cash equivalents"
+          }
         ],
         "debt": [
-          { "concept": "LongTermDebtCurrent", "label": "Current maturities of long-term debt" },
-          { "concept": "LongTermDebtNoncurrent", "label": "Long-term debt, net" }
+          {
+            "concept": "LongTermDebtCurrent",
+            "label": "Current maturities of long-term debt"
+          },
+          {
+            "concept": "LongTermDebtNoncurrent",
+            "label": "Long-term debt, net"
+          }
         ],
-        "capex": ["PaymentsToAcquireProductiveAssets"]
+        "capex": [
+          "PaymentsToAcquireProductiveAssets"
+        ]
       }
     },
     {
@@ -44,15 +137,72 @@
       "exchange": "Nasdaq",
       "cik": "0001181412",
       "fiscal_year_end": "December 31",
+      "color": "blue",
+      "question": "Is SpaceX worth its price?",
+      "about": {
+        "summary": "SpaceX launches rockets, runs the Starlink satellite internet service, and since 2026 also owns the AI company xAI.",
+        "summary_source_name": "SpaceX IPO prospectus (Form 424B4), June 12, 2026",
+        "summary_source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+        "notices": [
+          {
+            "text": "SpaceX shares began trading on June 12, 2026. With less than a year of history, a one-year return is not shown.",
+            "source_name": "SpaceX IPO prospectus (Form 424B4)",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+          },
+          {
+            "text": "SpaceX merged with xAI on February 2, 2026 and its reported figures include xAI for earlier years too. It also bought Cursor in August 2026. Some of the revenue growth shown here comes from these deals, not from rockets or Starlink.",
+            "source_name": "SpaceX IPO prospectus (Form 424B4)",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+            "compare": true
+          },
+          {
+            "text": "SpaceX has not filed an annual report yet, so its 2023 to 2025 full-year figures were typed in by hand from the IPO prospectus. Each one is marked \"hand-entered\" in the financials table.",
+            "source_name": "SpaceX IPO prospectus (Form 424B4)",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+          }
+        ],
+        "risks": [
+          {
+            "text": "Elon Musk held about 82.4% of the voting power after the IPO. SpaceX is a \"controlled company\", so other shareholders have little say.",
+            "source_name": "SpaceX IPO prospectus (Form 424B4)",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+          },
+          {
+            "text": "Insiders could not sell at the IPO. Large blocks of their shares become free to sell on March 18, May 17 and June 12, 2027.",
+            "source_name": "SpaceX IPO prospectus (Form 424B4), Shares Eligible for Future Sale",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+          }
+        ]
+      },
+      "globe": {
+        "label": "Starlink",
+        "queries": [
+          "GROUP=starlink"
+        ],
+        "sample": 300,
+        "relation": "Owned and operated by SpaceX."
+      },
       "manual_facts": "data/manual/SPCX.json",
       "sec": {
         "cash": [
-          { "concept": "CashAndCashEquivalentsAtCarryingValue", "label": "Cash and cash equivalents" },
-          { "concept": "MarketableSecuritiesCurrent", "label": "Marketable securities" }
+          {
+            "concept": "CashAndCashEquivalentsAtCarryingValue",
+            "label": "Cash and cash equivalents"
+          },
+          {
+            "concept": "MarketableSecuritiesCurrent",
+            "label": "Marketable securities"
+          }
         ],
         "debt": [
-          { "concept": "LongTermDebtAndCapitalLeaseObligationsCurrent", "label": "Debt and finance leases, current" },
-          { "concept": "LongTermDebtAndCapitalLeaseObligations", "label": "Debt and finance leases, net of current" }
+          {
+            "concept": "LongTermDebtAndCapitalLeaseObligationsCurrent",
+            "label": "Debt and finance leases, current"
+          },
+          {
+            "concept": "LongTermDebtAndCapitalLeaseObligations",
+            "label": "Debt and finance leases, net of current"
+          }
         ]
       }
     },
@@ -63,16 +213,59 @@
       "exchange": "Nasdaq",
       "cik": "0001780312",
       "fiscal_year_end": "December 31",
+      "color": "magenta",
+      "question": "Is AST SpaceMobile worth its price?",
+      "about": {
+        "summary": "AST SpaceMobile is building a satellite network meant to connect ordinary smartphones directly from space.",
+        "summary_source_name": "AST SpaceMobile annual report (Form 10-K) for 2025",
+        "summary_source_url": "https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm",
+        "notices": [
+          {
+            "text": "AST has three classes of shares. The market value here counts all three, not only the Class A shares that trade.",
+            "source_name": "AST SpaceMobile annual report (Form 10-K) for 2025",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm"
+          }
+        ],
+        "risks": [
+          {
+            "text": "AST says it has a history of losses and will need to raise significant additional capital to build more satellites.",
+            "source_name": "AST SpaceMobile annual report (Form 10-K) for 2025, Risk Factors",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm"
+          }
+        ]
+      },
+      "globe": {
+        "label": "BlueBird satellites",
+        "queries": [
+          "NAME=SPACEMOBILE",
+          "NAME=BLUEWALKER"
+        ],
+        "exclude": " DEB$",
+        "relation": "Owned and operated by AST SpaceMobile. The tracking catalog lists them under the name SPACEMOBILE."
+      },
       "sec": {
         "cash": [
-          { "concept": "CashAndCashEquivalentsAtCarryingValue", "label": "Cash and cash equivalents" }
+          {
+            "concept": "CashAndCashEquivalentsAtCarryingValue",
+            "label": "Cash and cash equivalents"
+          }
         ],
         "debt": [
-          { "concept": "LongTermDebtCurrent", "label": "Current portion of long-term debt" },
-          { "concept": "LongTermDebtNoncurrent", "label": "Long-term debt, net" }
+          {
+            "concept": "LongTermDebtCurrent",
+            "label": "Current portion of long-term debt"
+          },
+          {
+            "concept": "LongTermDebtNoncurrent",
+            "label": "Long-term debt, net"
+          }
         ],
-        "net_income": ["ProfitLoss"],
-        "total_operating_costs": ["OperatingExpenses"]
+        "net_income": [
+          "ProfitLoss"
+        ],
+        "total_operating_costs": [
+          "OperatingExpenses"
+        ]
       }
     },
     {
@@ -82,13 +275,50 @@
       "exchange": "NYSE",
       "cik": "0001836833",
       "fiscal_year_end": "January 31",
+      "color": "aqua",
+      "question": "Is Planet Labs worth its price?",
+      "about": {
+        "summary": "Planet Labs flies a fleet of Earth-imaging satellites and sells the pictures and data, mostly by subscription.",
+        "summary_source_name": "Planet Labs annual report (Form 10-K) for fiscal 2026",
+        "summary_source_url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526119957/pl-20260131.htm",
+        "notices": [
+          {
+            "text": "Planet's financial year ends on January 31, so its \"last 12 months\" end one month later than the other companies' do.",
+            "source_name": "Planet Labs annual report (Form 10-K) for fiscal 2026",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526119957/pl-20260131.htm"
+          }
+        ],
+        "risks": [
+          {
+            "text": "Two customers made up 13% and 12% of revenue in the year ended January 31, 2026.",
+            "source_name": "Planet Labs annual report (Form 10-K) for fiscal 2026, Risk Factors",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526119957/pl-20260131.htm"
+          }
+        ]
+      },
+      "globe": {
+        "label": "Planet imaging satellites",
+        "queries": [
+          "GROUP=planet"
+        ],
+        "relation": "Owned and operated by Planet Labs."
+      },
       "sec": {
         "cash": [
-          { "concept": "CashAndCashEquivalentsAtCarryingValue", "label": "Cash and cash equivalents" },
-          { "concept": "AvailableForSaleSecuritiesDebtSecuritiesCurrent", "label": "Short-term investments" }
+          {
+            "concept": "CashAndCashEquivalentsAtCarryingValue",
+            "label": "Cash and cash equivalents"
+          },
+          {
+            "concept": "AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+            "label": "Short-term investments"
+          }
         ],
         "debt": [
-          { "concept": "ConvertibleNotesPayable", "label": "Convertible notes" }
+          {
+            "concept": "ConvertibleNotesPayable",
+            "label": "Convertible notes"
+          }
         ]
       }
     }

@@ -1,0 +1,4 @@
+{
+  "_readme": "Your own bear, base and bull assumptions. While a company is missing here, the site uses the fixed starting rule in js/calc.js and says so on the page. To set your own, add an entry such as: \"RKLB\": { \"bear\": { \"growth\": 0.10, \"multiple\": 2.0, \"discount\": 0.10 }, \"base\": { ... }, \"bull\": { ... } }. Growth and discount are yearly rates as decimals (0.10 = 10%). Multiple is the EV-to-sales multiple in year five.",
+  "cases": {}
+}
