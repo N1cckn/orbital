@@ -91,6 +91,12 @@ export function installTermTips() {
 /** Company color as a CSS variable reference (the colors themselves live in css/site.css). */
 export const colorVar = (company) => `var(--co-${company.color ?? 'blue'})`;
 
+/** A round dot in the company's color: how its satellites look on the globe. */
+export function dot(company, size = 12) {
+  const h = size / 2;
+  return `<svg class="marker" width="${size}" height="${size}" viewBox="0 0 ${size} ${size}" aria-hidden="true" style="fill:${colorVar(company)}"><circle cx="${h}" cy="${h}" r="${h - 0.5}"/></svg>`;
+}
+
 /** A small shape that stands for a company, so identity never depends on color alone. */
 export const SHAPES = { blue: 'circle', amber: 'diamond', olive: 'square', magenta: 'triangle', aqua: 'plus' };
 export function marker(company, size = 12) {

@@ -14,7 +14,7 @@ Live site: https://n1cckn.github.io/orbital/
 
 ORBITAL asks one question about each company: is it worth its price? It covers Rocket Lab, Lockheed Martin, SpaceX, AST SpaceMobile and Planet Labs.
 
-- **Globe.** Earth with the real satellites tied to each company. Pick a company to see one sentence, three numbers and a link to the full analysis.
+- **Globe.** Earth from NASA photographs, lit by the Sun's real position, with the real satellites tied to each company and the real stars behind it. Pick a company to see one sentence, three numbers and a link to the full analysis.
 - **Companies.** One page per company, always in the same order: the question, three key numbers, one chart, a valuation model with sliders, risk flags, upcoming events, and the full financials with a source link for every figure.
 - **Compare.** Two companies side by side on six measures, with a plain warning whenever the comparison is not like for like.
 - **About.** Where the numbers come from, how the model works and what it leaves out.
@@ -41,11 +41,14 @@ A table of every figure with its source link is in [docs/FIGURES.md](docs/FIGURE
 | Share price | One closing price per company from a public quote page | Typed in by hand in `data/prices/`. See [docs/PRICE_FEED.md](docs/PRICE_FEED.md) for why |
 | Upcoming events | Company releases, SEC filings, launch schedules | `data/events.json`, each marked confirmed or estimated |
 | Satellite orbits | CelesTrak | `scripts/fetch-satellites.mjs` |
-| Coastlines | Natural Earth (public domain) | `assets/land.png` |
+| Earth photographs | NASA Blue Marble (one per month) and Black Marble (city lights) | `assets/earth/`, built by `scripts/dev/build-earth-textures.py` |
+| Day and night line | The Sun's position, calculated for the moment shown | `js/astro.js` |
+| Stars | Yale Bright Star Catalogue, 5th edition | `data/stars.json`, built by `scripts/dev/build-stars.py` |
+| Coastlines (used if the photographs cannot be shown) | Natural Earth (public domain) | `assets/land.png` |
 
 ## The four automated checks
 
-`npm test` runs these (79 tests in all) with nothing to install beyond Node.js 22. They also run on every push and before every scheduled data update.
+`npm test` runs these (85 tests in all) with nothing to install beyond Node.js 22. They also run on every push and before every scheduled data update.
 
 1. **A displayed ratio must match its inputs.** Each figure is recalculated from the raw stored numbers by separate code and compared with what the site shows.
 2. **Every figure must have a source and a date.**
@@ -101,7 +104,10 @@ css/site.css          all styling
 js/calc.js            every formula (shared by the site and the tests)
 js/format.js          turns numbers into the text shown
 js/views/             one file per page: home (globe), companies, company, compare, about
-js/globe.js           draws the globe and places the satellites
+js/globe.js           places the satellites and runs the globe
+js/earth-gl.js        draws Earth from the NASA photographs
+js/astro.js           where the Sun is (for day and night)
+js/sky.js             draws the stars
 data/                 all data, as JSON
 scripts/              the scripts that fetch and tidy the data
 tests/                the automated checks
@@ -121,6 +127,8 @@ docs/                 figures table, design notes, demo script, interview questi
 - Satellite orbits: [CelesTrak](https://celestrak.org/).
 - Orbit calculations: [satellite.js](https://github.com/shashwatak/satellite-js) (MIT licence).
 - Typeface: IBM Plex Sans (SIL Open Font Licence).
+- Earth photographs: NASA Earth Observatory, [Blue Marble Next Generation](https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/) and Black Marble 2016 (public domain).
+- Stars: Yale Bright Star Catalogue, 5th revised edition (Hoffleit and Warren, 1991).
 - Coastlines: [Natural Earth](https://www.naturalearthdata.com/) (public domain).
 
 The earlier version of this project (14 companies, simulated prices) is commit `78f87ef` in the history.

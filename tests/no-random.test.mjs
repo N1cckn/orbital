@@ -1,7 +1,7 @@
 // CHECK 4: no random number generator may be used for any financial figure.
 //
 // Scans every file the site ships and every data script. Random numbers are forbidden everywhere,
-// with no exceptions: even the background stars on the globe are placed by a fixed pattern.
+// with no exceptions: even the background stars on the globe are real catalogue stars.
 // Also fails if the old price proxy ever comes back.
 
 import test from 'node:test';
@@ -10,7 +10,8 @@ import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { ROOT, walk, exists } from './helpers.mjs';
 
-// The background stars are decoration. They may not read data, and (like everything else) may not use a random source.
+// The background stars are scenery. That file is handed the star catalogue; it may not load
+// anything itself, and (like everything else) may not use a random source.
 const DECORATION_ONLY = ['js/sky.js'];
 
 const shipped = [

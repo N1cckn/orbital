@@ -1,7 +1,7 @@
 // The Globe page: the first thing a visitor sees.
 
-import { loadData, loadSatellites, daysApart } from '../data.js';
-import { esc, marker, metricValue, SHAPES } from '../ui.js';
+import { loadData, loadSatellites, loadStars, daysApart } from '../data.js';
+import { esc, dot, metricValue } from '../ui.js';
 import { formatDate } from '../format.js';
 
 let globe = null;
@@ -10,6 +10,8 @@ export async function renderHome(root) {
   const data = await loadData();
   root.innerHTML = `
     <section class="globe-page" aria-labelledby="home-title">
+      <canvas id="sky" class="globe-canvas globe-layer" aria-hidden="true"></canvas>
+      <canvas id="earth" class="globe-canvas globe-layer" aria-hidden="true"></canvas>
       <canvas id="globe" class="globe-canvas" tabindex="0" role="img"
         aria-label="A rotating globe of Earth with the satellites linked to each of the five companies. Drag or use the arrow keys to turn it. The list of companies below does the same job for screen readers."></canvas>
       <img class="globe-still" data-src="assets/globe-still.jpg" alt="Earth seen from space with satellites around it" hidden>
@@ -27,7 +29,7 @@ export async function renderHome(root) {
           <ul>
             ${data.companies.map(({ company }) => `
               <li><button type="button" class="legend-item" data-ticker="${esc(company.ticker)}" aria-pressed="false">
-                ${marker(company, 13)}
+                ${dot(company, 11)}
                 <span class="legend-name">${esc(company.name)}</span>
                 <span class="legend-sats" data-sats="${esc(company.ticker)}">${esc(company.globe?.label ?? '')}</span>
               </button></li>`).join('')}
@@ -55,7 +57,7 @@ export async function renderHome(root) {
   function describe(ticker) {
     const orbitAge = satData ? daysApart(satData.elements_to, data.today) : 0;
     const base = satData
-      ? `Dots are real satellites. Their positions are calculated from orbits published by CelesTrak on ${formatDate(satData.elements_to)}; this is not a live feed. ${globe?.isRunning() ? 'Time runs 60 times faster than real life so you can see them move. ' : 'Motion is paused. '}Heights above Earth are compressed to fit the screen.${orbitAge > 14 ? ` The orbit data is ${orbitAge} days old, so positions are approximate.` : ''}`
+      ? `Each dot is a real satellite, placed from orbits published by CelesTrak on ${formatDate(satData.elements_to)}. This is calculated, not a live feed. ${globe?.isRunning() ? 'Time runs 60 times faster than real life so you can see them move. ' : 'Motion is paused. '}Heights above Earth are compressed to fit the screen.${globe?.photographic() ? ' Day, night and the stars are shown as they are at that moment. Earth photographs: NASA.' : ''}${orbitAge > 14 ? ` The orbit data is ${orbitAge} days old, so positions are approximate.` : ''}`
       : '';
     if (!ticker) return base;
     const { company } = data.byTicker[ticker];
@@ -74,7 +76,7 @@ export async function renderHome(root) {
     const m = analysis?.metrics;
     const priceDate = m?.price.value != null ? formatDate(m.price.period.end) : null;
     panel.innerHTML = `
-      <h2 tabindex="-1">${marker(company, 14)} ${esc(company.name)}</h2>
+      <h2 tabindex="-1">${dot(company, 13)} ${esc(company.name)}</h2>
       <p>${esc(company.about?.summary ?? '')}</p>
       <dl class="panel-numbers">
         <div><dt>Market value${priceDate ? `, ${esc(priceDate)}` : ''}</dt><dd>${m ? metricValue(m.market_cap) : 'Not available'}</dd></div>
@@ -97,7 +99,7 @@ export async function renderHome(root) {
   root.querySelector('.globe-page').addEventListener('keydown', (e) => { if (e.key === 'Escape' && !panel.hidden) panel.querySelector('.panel-close').click(); });
 
   function showStill(reason) {
-    canvas.hidden = true;
+    for (const layer of root.querySelectorAll('.globe-canvas')) layer.hidden = true;
     const still = root.querySelector('.globe-still');
     still.src = still.dataset.src; // only downloaded when it is needed
     still.hidden = false;
@@ -107,14 +109,15 @@ export async function renderHome(root) {
   }
 
   try {
-    const [{ createGlobe }, sats] = await Promise.all([import('../globe.js'), loadSatellites()]);
+    // The star catalogue is optional: without it the globe still runs, on a plain black sky.
+    const [{ createGlobe }, sats, stars] = await Promise.all([import('../globe.js'), loadSatellites(), loadStars().catch(() => null)]);
     if (!root.isConnected) return;
     satData = sats;
     const styles = getComputedStyle(canvas);
     const groups = data.companies
       .map(({ company }) => {
         const g = sats.groups.find((x) => x.ticker === company.ticker);
-        return g ? { ticker: company.ticker, color: styles.getPropertyValue(`--co-${company.color}`).trim(), shape: SHAPES[company.color], sats: g.sats } : null;
+        return g ? { ticker: company.ticker, color: styles.getPropertyValue(`--co-${company.color}`).trim(), sats: g.sats } : null;
       })
       .filter(Boolean);
     for (const g of sats.groups) {
@@ -122,7 +125,13 @@ export async function renderHome(root) {
       const { company } = data.byTicker[g.ticker] ?? {};
       if (label && company) label.textContent = g.shown < g.total ? `${company.globe.label}, ${g.shown.toLocaleString('en-US')} of ${g.total.toLocaleString('en-US')} shown` : `${company.globe.label}, ${g.total}`;
     }
-    globe = await createGlobe(canvas, groups, { stage: root.querySelector('#globe-stage'), startRunning: !reduceMotion, onPick: (ticker, name) => select(ticker, name) });
+    // NASA publishes one Blue Marble photograph per month, so snow and vegetation match the season.
+    const month = String(new Date().getUTCMonth() + 1).padStart(2, '0');
+    globe = await createGlobe(canvas, groups, {
+      stage: root.querySelector('#globe-stage'), startRunning: !reduceMotion, onPick: (ticker, name) => select(ticker, name),
+      skyCanvas: root.querySelector('#sky'), earthCanvas: root.querySelector('#earth'), stars,
+      textures: (kind, size) => (kind === 'day' ? `assets/earth/day-${month}-${size}.jpg` : `assets/earth/night-${size}.jpg`),
+    });
     if (!root.isConnected) { globe.destroy(); globe = null; return; }
     toggle.hidden = false;
     toggle.textContent = globe.isRunning() ? 'Pause' : 'Play';

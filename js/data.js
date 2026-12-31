@@ -75,5 +75,11 @@ export function loadSatellites() {
   return satellites;
 }
 
+let stars = null;
+export function loadStars() {
+  if (!stars) stars = getJson('data/stars.json');
+  return stars;
+}
+
 /** Whole days between two YYYY-MM-DD dates. */
 export const daysApart = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 86400000);

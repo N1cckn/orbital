@@ -10,7 +10,7 @@ Both were built as working pages, not drawings. Screenshots of each are in `docs
 | Company page | ![A company](design/a-company.jpg) | ![B company](design/b-company.jpg) |
 | Typeface | IBM Plex Sans (stored in the repo, no outside font service) | The device's own system font |
 | Color | Black ink on white. Color appears only on company markers and bars | Navy ink with a cobalt blue accent on numbers, buttons and the active tab |
-| Sky | Near-black | Deep navy |
+| Sky | Black, with the real stars | Deep navy |
 | Shapes | Square corners, thin rules between sections | Square corners, heavy rules between sections |
 
 ## Why Direction A
@@ -45,7 +45,7 @@ Five colors have to stay distinguishable for the roughly 1 in 12 men who are col
 
 Results of the check (higher is better; the pass marks are 8 for color-blind separation and 15 for normal vision):
 
-- Dark sky: worst pair 11.5 for color-blind viewers, 19.0 for normal vision. All five pass 3:1 contrast against the sky.
+- Dark sky (checked against pure black): worst pair 11.5 for color-blind viewers, 19.0 for normal vision. All five pass 3:1 contrast against the sky.
 - White page: worst pair 10.2 for color-blind viewers, 17.1 for normal vision. All five pass 3:1 contrast against white.
 
 Each company also has its own shape, and its name is always written next to its mark, so nothing depends on color alone.
@@ -62,6 +62,29 @@ Run with Chromium at 1440 x 900 (laptop) and 390 x 844 (phone):
 - If the globe cannot run, a still picture is shown and the company list still works.
 - If a data file fails to load, the affected figure says "Not available". No number is filled in.
 - The globe ran at about 60 frames a second in a test browser with no graphics card.
+
+## The globe
+
+The first version of the rebuilt globe was a flat blue-and-grey drawing with a different shape for each company's satellites. It read as a diagram, not as Earth. The current one is built from real pictures and real positions:
+
+| What you see | Where it comes from |
+|---|---|
+| The sunlit side of Earth | NASA's Blue Marble photograph for the current month (snow cover changes with the season) |
+| The night side and city lights | NASA's Black Marble photograph |
+| The line between day and night | Calculated from the Sun's actual position at the moment shown (`js/astro.js`, checked by tests against known solstice, equinox and sundial values) |
+| The thin blue edge | The atmosphere, drawn brighter on the sunlit side and warm where day meets night |
+| The stars | The Yale Bright Star Catalogue: about 9,000 real stars at their true positions, brightness and color. Turning the globe turns the sky with it |
+| Each point of light | One real satellite, with a short trail showing where it has just been |
+
+Choices made:
+
+- **The sky is black**, not navy, because space is.
+- **Satellites are round points of light** in the company's color, with a thin dark edge so they stay visible over bright ice and desert. The shapes (diamond, square and so on) are gone from the globe. They are still used on the light pages next to bars and table rows.
+- **The opening view always has the Sun off to the left**, so most of the face is in daylight and the right-hand edge is in night. As Earth turns, places roll into evening and their lights come on. Which continent you see first depends on the time of day you open the page.
+- **No clouds.** NASA's picture is a cloud-free composite. Adding a cloud layer would look good but would not be today's weather, so it is left out.
+- **No glow for its own sake.** The only glows are the atmosphere and a small halo on each satellite.
+
+If the browser cannot draw the photographs, the globe falls back to a plain drawn map with the same satellites. If it cannot run at all, a still picture is shown.
 
 ## Globe honesty notes
 
