@@ -1,32 +1,32 @@
 {
   "fundamentals": {
     "RKLB": {
-      "last_attempt": "2027-01-01T03:51:21.099Z",
-      "last_success": "2027-01-01T03:51:21.099Z",
+      "last_attempt": "2027-01-02T03:33:04.543Z",
+      "last_success": "2027-01-02T03:33:04.543Z",
       "ok": true,
       "error": null
     },
     "LMT": {
-      "last_attempt": "2027-01-01T03:51:22.422Z",
-      "last_success": "2027-01-01T03:51:22.422Z",
+      "last_attempt": "2027-01-02T03:33:05.707Z",
+      "last_success": "2027-01-02T03:33:05.707Z",
       "ok": true,
       "error": null
     },
     "SPCX": {
-      "last_attempt": "2027-01-01T03:51:23.513Z",
-      "last_success": "2027-01-01T03:51:23.513Z",
+      "last_attempt": "2027-01-02T03:33:06.826Z",
+      "last_success": "2027-01-02T03:33:06.826Z",
       "ok": true,
       "error": null
     },
     "ASTS": {
-      "last_attempt": "2027-01-01T03:51:24.699Z",
-      "last_success": "2027-01-01T03:51:24.699Z",
+      "last_attempt": "2027-01-02T03:33:07.946Z",
+      "last_success": "2027-01-02T03:33:07.946Z",
       "ok": true,
       "error": null
     },
     "PL": {
-      "last_attempt": "2027-01-01T03:51:25.857Z",
-      "last_success": "2027-01-01T03:51:25.857Z",
+      "last_attempt": "2027-01-02T03:33:09.119Z",
+      "last_success": "2027-01-02T03:33:09.119Z",
       "ok": true,
       "error": null
     }
